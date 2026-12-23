@@ -1,0 +1,19 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', 'Segoe UI', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Noto Color Emoji';
+    --color-unn-navy: #0B2D5C;
+    --color-unn-navy-dark: #071E3D;
+    --color-unn-blue: #1D4ED8;
+    --color-unn-gold: #D97706;
+    --color-unn-gold-light: #F59E0B;
+}
+
+[x-cloak] {
+    display: none !important;
+}

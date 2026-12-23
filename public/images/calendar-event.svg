@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#F8FAFC"/>
+  <rect x="80" y="60" width="640" height="360" rx="24" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="3"/>
+  <path d="M80 84C80 70.7 90.7 60 104 60H696C709.3 60 720 70.7 720 84V145H80V84Z" fill="#0B2D5C"/>
+  <rect x="175" y="36" width="24" height="52" rx="12" fill="#D97706"/>
+  <rect x="601" y="36" width="24" height="52" rx="12" fill="#D97706"/>
+  <g fill="#E2E8F0">
+    <rect x="135" y="190" width="95" height="65" rx="10"/>
+    <rect x="255" y="190" width="95" height="65" rx="10" fill="#DBEAFE"/>
+    <rect x="375" y="190" width="95" height="65" rx="10" fill="#FEF3C7" stroke="#D97706" stroke-width="3"/>
+    <rect x="495" y="190" width="95" height="65" rx="10"/>
+    <rect x="135" y="280" width="95" height="65" rx="10"/>
+    <rect x="255" y="280" width="95" height="65" rx="10"/>
+    <rect x="375" y="280" width="95" height="65" rx="10" fill="#DCFCE7"/>
+    <rect x="495" y="280" width="95" height="65" rx="10"/>
+  </g>
+  <text x="400" y="114" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="24" font-weight="700">KALENDER AKADEMIK UNN 2026/2027</text>
+</svg>

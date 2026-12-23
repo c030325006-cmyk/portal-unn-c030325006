@@ -1,0 +1,61 @@
+{
+  "project": {
+    "name": "projects/18165651285271774387",
+    "title": "Universitas Negeri Nusantara Portal",
+    "designSystem": "assets/168f077d87c84386a5137efc5b6a16dc",
+    "origin": "MCP (Antigravity IDE + Google Stitch)"
+  },
+  "exported_screens": [
+    {
+      "folder": "1_beranda_unn",
+      "screenshot": "01-beranda-unn.png",
+      "label": "1. Beranda UNN (Desktop)"
+    },
+    {
+      "folder": "2_kalender_akademik_awal",
+      "screenshot": "02-kalender-akademik-awal.png",
+      "label": "2. Kalender Akademik (Awal)"
+    },
+    {
+      "folder": "3_kalender_akademik_revisi_1",
+      "screenshot": "03-kalender-akademik-revisi-1.png",
+      "label": "3. Kalender Akademik (Revisi 1)"
+    },
+    {
+      "folder": "4_login_portal_admin",
+      "screenshot": "04-login-portal-admin.png",
+      "label": "4. Login Portal Admin UNN"
+    },
+    {
+      "folder": "5_dashboard_admin_awal",
+      "screenshot": "05-dashboard-admin-awal.png",
+      "label": "5. Dashboard Admin (Awal)"
+    },
+    {
+      "folder": "6_dashboard_admin_revisi_2",
+      "screenshot": "06-dashboard-admin-revisi-2.png",
+      "label": "6. Dashboard Admin (Revisi 2 & 3)"
+    },
+    {
+      "folder": "7_beranda_kalender_mobile",
+      "screenshot": "07-beranda-kalender-mobile.png",
+      "label": "7. Beranda & Kalender (Mobile)"
+    }
+  ],
+  "revisions": [
+    {
+      "revision": 1,
+      "target_screen": "Kalender Akademik - Universitas Negeri Nusantara (UNN)",
+      "before": "02-kalender-akademik-awal.png",
+      "after": "03-kalender-akademik-revisi-1.png",
+      "changes": "Menambahkan 3 kartu ringkasan jumlah agenda per semester (Ganjil, Genap, Antara), badge status waktu berkode warna kontras, serta tombol Reset Filter."
+    },
+    {
+      "revision": 2,
+      "target_screen": "Dashboard Admin - Kelola Kalender Akademik UNN",
+      "before": "05-dashboard-admin-awal.png",
+      "after": "06-dashboard-admin-revisi-2.png",
+      "changes": "Menambahkan aksen garis emas #D97706 pada emblem sidebar UNN, memisahkan grup menu Konten Akademik (Admin & Editor) vs Administrasi Sistem (Khusus Admin), dan menambahkan pratinjau form Tambah Agenda dengan rentang tanggal & unggah gambar Maks 2 MB."
+    }
+  ]
+}

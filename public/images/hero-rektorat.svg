@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 640" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="640" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#071D3B"/>
+      <stop offset="55%" stop-color="#0B2D5C"/>
+      <stop offset="100%" stop-color="#1E3A8A"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="640" fill="url(#bg)"/>
+  <circle cx="980" cy="120" r="190" fill="#1D4ED8" fill-opacity="0.22"/>
+  <circle cx="180" cy="520" r="240" fill="#D97706" fill-opacity="0.12"/>
+  <!-- Modern Rectorate Building -->
+  <rect x="240" y="250" width="720" height="290" rx="8" fill="#10376E" stroke="#3B82F6" stroke-opacity="0.35" stroke-width="2"/>
+  <polygon points="600,130 200,255 1000,255" fill="#164382" stroke="#F59E0B" stroke-width="3"/>
+  <rect x="460" y="195" width="280" height="345" fill="#0D3163" stroke="#60A5FA" stroke-opacity="0.3"/>
+  <!-- Pillars -->
+  <g fill="#E2E8F0" fill-opacity="0.88">
+    <rect x="290" y="285" width="24" height="225" rx="3"/>
+    <rect x="355" y="285" width="24" height="225" rx="3"/>
+    <rect x="495" y="265" width="26" height="245" rx="3"/>
+    <rect x="558" y="265" width="26" height="245" rx="3"/>
+    <rect x="618" y="265" width="26" height="245" rx="3"/>
+    <rect x="681" y="265" width="26" height="245" rx="3"/>
+    <rect x="820" y="285" width="24" height="225" rx="3"/>
+    <rect x="885" y="285" width="24" height="225" rx="3"/>
+  </g>
+  <rect x="180" y="510" width="840" height="32" rx="4" fill="url(#gold)"/>
+  <rect x="130" y="542" width="940" height="26" rx="4" fill="#092247"/>
+  <circle cx="600" cy="215" r="24" fill="url(#gold)"/>
+  <text x="600" y="598" text-anchor="middle" fill="#93C5FD" font-family="Segoe UI, sans-serif" font-size="20" font-weight="600" letter-spacing="3">GEDUNG REKTORAT UNIVERSITAS NEGERI NUSANTARA</text>
+</svg>

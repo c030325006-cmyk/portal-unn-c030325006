@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#0F294E"/>
+  <rect x="60" y="65" width="680" height="350" rx="20" fill="#173B6E" stroke="#F59E0B" stroke-opacity="0.45"/>
+  <polygon points="400,125 250,185 400,245 550,185" fill="#071933" stroke="#F59E0B" stroke-width="5"/>
+  <path d="M310 212V285C310 308 350 326 400 326C450 326 490 308 490 285V212" fill="#0B2D5C" stroke="#93C5FD" stroke-width="4"/>
+  <line x1="535" y1="190" x2="535" y2="290" stroke="#F59E0B" stroke-width="6"/>
+  <circle cx="535" cy="295" r="10" fill="#F59E0B"/>
+  <text x="400" y="382" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, sans-serif" font-size="22" font-weight="700">SIDANG TERBUKA &amp; WISUDA SARJANA UNN</text>
+</svg>

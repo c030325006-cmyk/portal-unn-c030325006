@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 560" fill="none">
+  <defs>
+    <linearGradient id="pbg" x1="0" y1="0" x2="480" y2="560" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B2D5C"/>
+      <stop offset="100%" stop-color="#1E40AF"/>
+    </linearGradient>
+  </defs>
+  <rect width="480" height="560" rx="24" fill="url(#pbg)"/>
+  <circle cx="240" cy="215" r="145" fill="#1D4ED8" fill-opacity="0.25"/>
+  <!-- Academic Portrait Silhouette -->
+  <circle cx="240" cy="190" r="68" fill="#F1F5F9"/>
+  <path d="M108 470C108 378 164 320 240 320C316 320 372 378 372 470V560H108V470Z" fill="#0F172A"/>
+  <!-- Academic Tie & Gold Pin -->
+  <polygon points="240,325 224,358 240,455 256,358" fill="#D97706"/>
+  <path d="M196 322L240 375L284 322" stroke="#FFFFFF" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="292" cy="390" r="9" fill="#F59E0B"/>
+  <rect x="40" y="485" width="400" height="48" rx="12" fill="#071D3B" fill-opacity="0.85" stroke="#D97706"/>
+  <text x="240" y="515" text-anchor="middle" fill="#F8FAFC" font-family="Segoe UI, sans-serif" font-size="16" font-weight="700">Prof. Dr. Ir. H. Hendra Wijaya, M.Eng.</text>
+</svg>

@@ -1,0 +1,693 @@
+<!DOCTYPE html>
+
+<html class="scroll-smooth" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Beranda — Universitas Negeri Nusantara (UNN)</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-surface": "#191c1e",
+            "outline-variant": "#c4c6d0",
+            "surface-bright": "#f7f9fb",
+            "tertiary": "#2b1300",
+            "on-tertiary-container": "#df7c0f",
+            "on-secondary-fixed-variant": "#0039b5",
+            "primary-fixed-dim": "#acc7ff",
+            "on-tertiary-fixed-variant": "#6e3900",
+            "primary": "#00183b",
+            "tertiary-fixed-dim": "#ffb77d",
+            "surface-container": "#eceef0",
+            "on-background": "#191c1e",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-high": "#e6e8ea",
+            "on-error": "#ffffff",
+            "error": "#ba1a1a",
+            "on-secondary-fixed": "#001551",
+            "on-tertiary": "#ffffff",
+            "surface-container-low": "#f2f4f6",
+            "secondary-fixed-dim": "#b7c4ff",
+            "on-surface-variant": "#44474f",
+            "on-primary": "#ffffff",
+            "on-tertiary-fixed": "#2f1500",
+            "primary-container": "#0b2d5c",
+            "surface": "#f7f9fb",
+            "inverse-surface": "#2d3133",
+            "outline": "#747780",
+            "inverse-on-surface": "#eff1f3",
+            "secondary-container": "#4069f2",
+            "on-primary-fixed-variant": "#2a4676",
+            "tertiary-fixed": "#ffdcc3",
+            "inverse-primary": "#acc7ff",
+            "tertiary-container": "#4a2400",
+            "secondary": "#1d4ed8",
+            "secondary-fixed": "#dce1ff",
+            "background": "#f7f9fb",
+            "surface-variant": "#e0e3e5",
+            "surface-tint": "#435e90",
+            "on-secondary-container": "#fffbff",
+            "surface-dim": "#d8dadc",
+            "on-primary-container": "#7b96cb",
+            "on-error-container": "#93000a",
+            "primary-fixed": "#d7e2ff",
+            "on-primary-fixed": "#001b40",
+            "surface-container-highest": "#e0e3e5",
+            "error-container": "#ffdad6",
+            "on-secondary": "#ffffff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-md": "1rem",
+            "space-sm": "0.5rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "margin": "1.5rem",
+            "gutter": "1.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "headline-md-mobile": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-md-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-surface-container-lowest text-on-surface font-body-md antialiased selection:bg-primary-fixed selection:text-primary">
+<!-- 1. Topbar Kontak Kampus -->
+<div class="bg-primary text-on-primary">
+<div class="max-w-7xl mx-auto px-6 py-2 flex flex-wrap justify-between items-center gap-2 font-body-sm text-body-sm">
+<div class="flex flex-wrap items-center gap-x-6 gap-y-1">
+<a class="flex items-center gap-1.5 text-primary-fixed-dim hover:text-on-primary transition-colors" href="mailto:info@unn.ac.id">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+<span>info@unn.ac.id</span>
+</a>
+<a class="flex items-center gap-1.5 text-primary-fixed-dim hover:text-on-primary transition-colors" href="tel:02178901234">
+<span class="material-symbols-outlined text-[16px]">call</span>
+<span>(021) 7890-1234</span>
+</a>
+<span class="hidden sm:flex items-center gap-1.5 text-primary-fixed-dim">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+<span>Jl. Nusantara Raya No. 1, Depok, Jawa Barat</span>
+</span>
+</div>
+<div class="hidden md:flex items-center gap-4 text-primary-fixed-dim">
+<span>Terakreditasi Unggul BAN-PT</span>
+</div>
+</div>
+</div>
+<!-- Sticky Navbar -->
+<header class="bg-surface-container-lowest dark:bg-inverse-surface docked full-width top-0 sticky z-50 border-b border-outline-variant dark:border-outline">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-6 py-4">
+<!-- Brand Logo & Emblem -->
+<a class="flex items-center gap-3 group" href="#beranda">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-[24px]">account_balance</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-lg text-title-lg font-bold text-primary dark:text-inverse-primary leading-tight tracking-tight">Universitas Negeri Nusantara</span>
+<span class="font-label-sm text-label-sm text-on-surface-variant">UNN • Unggul &amp; Berdaya Saing</span>
+</div>
+</a>
+<!-- Desktop Navigation -->
+<nav class="hidden lg:flex items-center gap-6 font-label-lg text-label-lg">
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary dark:border-inverse-primary pb-1 transition-colors duration-200" href="#beranda">Beranda</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#profil">Profil</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#program-studi">Program Studi</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#kalender-akademik">Kalender Akademik</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#berita">Berita</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#pengumuman">Pengumuman</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200 pb-1" href="#fasilitas">Fasilitas</a>
+</nav>
+<!-- Trailing Primary Action & Mobile Toggle -->
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center gap-2 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg px-4 py-2.5 rounded-xl transition-colors duration-200" href="#portal-admin">
+<span class="material-symbols-outlined text-[18px]">admin_panel_settings</span>
+<span>Portal Admin</span>
+</a>
+<button aria-label="Buka Menu" class="lg:hidden p-2 rounded-xl text-on-surface-variant hover:bg-surface-container-low transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined text-[24px]">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden lg:hidden bg-surface-container-lowest border-t border-outline-variant px-6 py-4 space-y-3" id="mobile-menu">
+<a class="block font-label-lg text-label-lg text-primary font-bold py-1.5" href="#beranda">Beranda</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-1.5" href="#profil">Profil</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-1.5" href="#program-studi">Program Studi</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-1.5" href="#kalender-akademik">Kalender Akademik</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-1.5" href="#berita">Berita</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-1.5" href="#pengumuman">Pengumuman</a>
+<a class="block font-label-lg text-label-lg text-on-surface-variant hover:text-primary py-1.5" href="#fasilitas">Fasilitas</a>
+<a class="inline-flex items-center gap-2 bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2.5 rounded-xl mt-2" href="#portal-admin">
+<span class="material-symbols-outlined text-[18px]">admin_panel_settings</span>
+<span>Portal Admin</span>
+</a>
+</div>
+</header>
+<main>
+<!-- 2. Hero Banner -->
+<section class="relative bg-primary-container text-on-primary overflow-hidden" id="beranda">
+<div class="absolute inset-0">
+<img class="w-full h-full object-cover opacity-30" data-alt="A grand architectural photograph of the Universitas Negeri Nusantara Rectorate building in Indonesia, featuring modern neoclassical columns, clean glass facades, and lush tropical campus landscaping under a crisp morning sky. Tinted with a deep academic navy blue atmosphere, high-contrast clean lighting, corporate modern institutional aesthetic." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCV1wd4KJW1cbigWRnhU3k9iA0aDGvSGcalPVuJKXO53u8IR4JfVp1TDONQTL3Z5FmFk7mvnj0hp6rnVC6aBhumbEIJCXTEdqbUTkfIJFzllnFbhgMPe3HN7p4esYmo9Eui-P6Ugxz7DN69Wnbz0GW6pHeIL7geywuYOTXQRdrtM8YmNETylPH6Jj1NWAkNkFaM906gEsCEkHrKMSttEs_59G0ONCQirh-VTyZReb2mG7ErPj_3cpqWjGDIoC4ZaJ8"/>
+<div class="absolute inset-0 bg-gradient-to-r from-primary via-primary-container/90 to-primary-container/75"></div>
+</div>
+<div class="relative max-w-7xl mx-auto px-6 py-16 lg:py-24">
+<div class="max-w-3xl">
+<!-- Badge Cendekia Gold -->
+<div class="inline-flex items-center gap-2 bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-3.5 py-1.5 rounded-full mb-6">
+<span class="material-symbols-outlined text-[16px]" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span>Tahun Akademik 2026/2027</span>
+</div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-on-primary mb-6">
+            Membangun Generasi Unggul Riset Inovatif dan Berdaya Saing Global
+          </h1>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim mb-8 max-w-2xl">
+            Universitas Negeri Nusantara berkomitmen mencetak lulusan berintegritas, menguasai teknologi masa depan, dan berkontribusi nyata bagi kemajuan bangsa melalui pendidikan tinggi berkualitas.
+          </p>
+<!-- CTA Buttons -->
+<div class="flex flex-wrap items-center gap-4 mb-12">
+<a class="inline-flex items-center gap-2 bg-secondary hover:bg-secondary-container text-on-secondary font-label-lg text-label-lg px-6 py-3.5 rounded-xl transition-colors duration-200" href="#program-studi">
+<span>Jelajahi Program Studi</span>
+<span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+</a>
+<a class="inline-flex items-center gap-2 bg-transparent border border-on-primary/40 hover:bg-on-primary/10 text-on-primary font-label-lg text-label-lg px-6 py-3.5 rounded-xl transition-colors duration-200" href="#kalender-akademik">
+<span class="material-symbols-outlined text-[20px]">calendar_month</span>
+<span>Lihat Kalender Akademik</span>
+</a>
+</div>
+</div>
+<!-- 4 Metrik Statistik Kampus -->
+<div class="grid grid-cols-2 lg:grid-cols-4 gap-4 pt-8 border-t border-on-primary/15">
+<div class="bg-primary/50 backdrop-blur-sm border border-on-primary/10 rounded-xl p-5">
+<div class="font-headline-md text-headline-md text-on-primary mb-1">32.000+</div>
+<div class="font-body-md text-body-md text-primary-fixed-dim">Mahasiswa Aktif</div>
+</div>
+<div class="bg-primary/50 backdrop-blur-sm border border-on-primary/10 rounded-xl p-5">
+<div class="font-headline-md text-headline-md text-on-primary mb-1">14</div>
+<div class="font-body-md text-body-md text-primary-fixed-dim">Fakultas</div>
+</div>
+<div class="bg-primary/50 backdrop-blur-sm border border-on-primary/10 rounded-xl p-5">
+<div class="font-headline-md text-headline-md text-on-primary mb-1">85+</div>
+<div class="font-body-md text-body-md text-primary-fixed-dim">Program Studi</div>
+</div>
+<div class="bg-primary/50 backdrop-blur-sm border border-on-primary/10 rounded-xl p-5">
+<div class="font-headline-md text-headline-md text-tertiary-fixed-dim mb-1">Unggul</div>
+<div class="font-body-md text-body-md text-primary-fixed-dim">Akreditasi BAN-PT</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 3. Seksi Sambutan Rektor -->
+<section class="bg-surface-container-lowest py-16 lg:py-20" id="profil">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-center">
+<!-- Foto Resmi Rektor -->
+<div class="lg:col-span-5">
+<div class="relative rounded-xl overflow-hidden border border-outline-variant bg-surface-container-low">
+<img class="w-full aspect-[4/5] object-cover" data-alt="An official, dignified portrait of Prof. Dr. Ir. H. Hendra Wijaya, M.Eng., an Indonesian university rector in his late 50s wearing a tailored deep navy academic suit, white shirt, and subtle gold-accented tie. Clean studio lighting against a soft neutral light gray background, authoritative and approachable expression, modern corporate academic photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuABxy8dkGP0WkLdQpoPszgrIUbLK6GX2tz6_faD5RbBHfd1tpDJ68iuP1lDNeMBV9bVX8Q8uejAUKtlLnImmaApVLlKkgG1egF_Xog8aBTyM1Pn9nBLoWnCi0CFwNo9J2dEGVqy8Ylki5mqGhxAXNgrIygEOgeE9OKahgMYpTNsNcJDjbLNCNfsgybKMYx0ad4N9xgK8OUj2GoGfY5aasMxNS2BW0tMZ5w9ZHWCqrOAhkXAuJtNXCYK8IjDPclpOlc"/>
+</div>
+</div>
+<!-- Kutipan Sambutan Akademik -->
+<div class="lg:col-span-7">
+<div class="inline-flex items-center gap-2 text-secondary font-label-md text-label-md uppercase tracking-wider mb-3">
+<span class="w-6 h-0.5 bg-secondary"></span>
+<span>Sambutan Rektor</span>
+</div>
+<h2 class="font-headline-md-mobile md:font-headline-md text-headline-md-mobile md:text-headline-md text-primary mb-6">
+              Menyongsong Masa Depan Pendidikan Tinggi yang Adaptif dan Berdampak
+            </h2>
+<blockquote class="font-body-lg text-body-lg text-on-surface-variant space-y-4 mb-8 border-l-4 border-on-tertiary-container pl-6">
+<p>
+                "Selamat datang di portal resmi Universitas Negeri Nusantara. Sebagai institusi pendidikan tinggi yang menjunjung tinggi integritas ilmiah, kami terus bertransformasi menghadirkan ekosistem riset dan pembelajaran yang relevan dengan tantangan global."
+              </p>
+<p>
+                "Melalui sinergi antara dosen, mahasiswa, dan mitra industri, UNN bertekad melahirkan pemimpin masa depan yang tidak hanya unggul secara intelektual, tetapi juga memiliki kepekaan sosial dan etika kebangsaan yang kokoh."
+              </p>
+</blockquote>
+<div class="pt-4 border-t border-outline-variant">
+<div class="font-title-md text-title-md text-primary">Prof. Dr. Ir. H. Hendra Wijaya, M.Eng.</div>
+<div class="font-body-md text-body-md text-on-surface-variant">Rektor Universitas Negeri Nusantara</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 4. Seksi Unggulan Kalender Akademik -->
+<section class="bg-surface py-16 lg:py-20 border-y border-outline-variant" id="kalender-akademik">
+<div class="max-w-7xl mx-auto px-6">
+<div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10">
+<div>
+<div class="inline-flex items-center gap-2 text-secondary font-label-md text-label-md mb-2">
+<span class="material-symbols-outlined text-[18px]">event_note</span>
+<span>Agenda Resmi</span>
+</div>
+<h2 class="font-headline-md-mobile md:font-headline-md text-headline-md-mobile md:text-headline-md text-primary">
+              Kalender Akademik 2026/2027
+            </h2>
+</div>
+<!-- Filter Semester Tabs -->
+<div aria-label="Filter Semester" class="flex flex-wrap gap-2" role="tablist">
+<button class="semester-tab bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-xl transition-colors duration-200" data-filter="all" type="button">Semua</button>
+<button class="semester-tab bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary font-label-lg text-label-lg px-4 py-2 rounded-xl transition-colors duration-200" data-filter="ganjil" type="button">Semester Ganjil</button>
+<button class="semester-tab bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary font-label-lg text-label-lg px-4 py-2 rounded-xl transition-colors duration-200" data-filter="genap" type="button">Semester Genap</button>
+<button class="semester-tab bg-surface-container-lowest text-on-surface-variant border border-outline-variant hover:border-primary font-label-lg text-label-lg px-4 py-2 rounded-xl transition-colors duration-200" data-filter="antara" type="button">Semester Antara</button>
+</div>
+</div>
+<!-- Timeline Cards -->
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6" id="kalender-grid">
+<article class="kalender-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors" data-semester="ganjil">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md px-3 py-1 rounded-full">Semester Ganjil</span>
+<span class="font-label-md text-label-md text-on-tertiary-container">10 – 21 Agu 2026</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Pengisian &amp; Persetujuan KRS</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Mahasiswa aktif wajib menyusun rencana studi melalui portal SIAKAD bersama dosen pembimbing akademik.</p>
+</article>
+<article class="kalender-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors" data-semester="ganjil">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md px-3 py-1 rounded-full">Semester Ganjil</span>
+<span class="font-label-md text-label-md text-on-tertiary-container">1 Sep 2026</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Awal Kuliah Semester Ganjil</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Hari pertama perkuliahan efektif bagi seluruh program sarjana, magister, dan doktor di lingkungan UNN.</p>
+</article>
+<article class="kalender-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors" data-semester="ganjil">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-md text-label-md px-3 py-1 rounded-full">Semester Ganjil</span>
+<span class="font-label-md text-label-md text-on-tertiary-container">19 – 30 Okt 2026</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Ujian Tengah Semester (UTS)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Evaluasi capaian pembelajaran tengah semester secara terjadwal di masing-masing fakultas.</p>
+</article>
+<article class="kalender-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors" data-semester="genap">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-3 py-1 rounded-full">Semester Genap</span>
+<span class="font-label-md text-label-md text-on-tertiary-container">8 – 19 Feb 2027</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Awal Kuliah Semester Genap</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Pembukaan perkuliahan semester genap setelah masa registrasi ulang dan pengisian KRS selesai.</p>
+</article>
+<article class="kalender-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors" data-semester="genap">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-3 py-1 rounded-full">Semester Genap</span>
+<span class="font-label-md text-label-md text-on-tertiary-container">7 – 18 Jun 2027</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Ujian Akhir Semester (UAS)</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Pelaksanaan ujian akhir semester dan pengumpulan tugas akhir mata kuliah untuk penilaian final.</p>
+</article>
+<article class="kalender-card bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors" data-semester="antara">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-3 py-1 rounded-full">Semester Antara</span>
+<span class="font-label-md text-label-md text-on-tertiary-container">24 Jul 2027</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Wisuda Periode II Tahun 2027</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Prosesi pengukuhan lulusan sarjana dan pascasarjana bertempat di Auditorium Nusantara.</p>
+</article>
+</div>
+</div>
+</section>
+<!-- 5. Seksi Ringkasan Visi Misi & Grid Program Studi Terakreditasi Unggul -->
+<section class="bg-surface-container-lowest py-16 lg:py-20" id="program-studi">
+<div class="max-w-7xl mx-auto px-6">
+<!-- Visi & Misi -->
+<div class="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-16">
+<div class="bg-primary-container text-on-primary rounded-xl p-8">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-[28px]">visibility</span>
+<h2 class="font-headline-sm text-headline-sm">Visi Universitas</h2>
+</div>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim">
+              Menjadi universitas riset kelas dunia yang unggul dalam pengembangan ilmu pengetahuan, teknologi, dan seni yang berlandaskan nilai-nilai luhur Nusantara pada tahun 2035.
+            </p>
+</div>
+<div class="bg-surface border border-outline-variant rounded-xl p-8">
+<div class="flex items-center gap-3 mb-4">
+<span class="material-symbols-outlined text-secondary text-[28px]">flag</span>
+<h2 class="font-headline-sm text-headline-sm text-primary">Misi Utama</h2>
+</div>
+<ul class="space-y-2.5 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span>
+<span>Menyelenggarakan pendidikan tinggi bermutu tinggi yang adaptif terhadap perkembangan industri global.</span>
+</li>
+<li class="flex items-start gap-2.5">
+<span class="material-symbols-outlined text-secondary text-[18px] mt-0.5">check_circle</span>
+<span>Mengembangkan riset inovatif dan pengabdian masyarakat yang berdampak nyata bagi pembangunan nasional.</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Grid Program Studi Terakreditasi Unggul -->
+<div class="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8">
+<div>
+<h2 class="font-headline-md-mobile md:font-headline-md text-headline-md-mobile md:text-headline-md text-primary mb-2">
+              Program Studi Terakreditasi Unggul
+            </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+              Pilihan program studi unggulan dengan standar kurikulum internasional dan fasilitas laboratorium modern.
+            </p>
+</div>
+<a class="inline-flex items-center gap-1.5 text-secondary font-label-lg text-label-lg hover:underline shrink-0" href="#program-studi">
+<span>Lihat Semua 85+ Prodi</span>
+<span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="w-10 h-10 rounded-lg bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">computer</span>
+</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-3 py-1 rounded-full">Terakreditasi Unggul</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Teknik Informatika</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">Fakultas Ilmu Komputer • S1</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Fokus pada kecerdasan buatan, rekayasa perangkat lunak, dan keamanan siber skala enterprise.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="w-10 h-10 rounded-lg bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">medical_services</span>
+</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-3 py-1 rounded-full">Terakreditasi Unggul</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Kedokteran</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">Fakultas Kedokteran • S1 &amp; Profesi</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Pendidikan klinis terintegrasi dengan rumah sakit pendidikan berstandar nasional dan riset biomedis.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="w-10 h-10 rounded-lg bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">trending_up</span>
+</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-3 py-1 rounded-full">Terakreditasi Unggul</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Manajemen</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">Fakultas Ekonomi &amp; Bisnis • S1</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Membekali mahasiswa dengan kepemimpinan strategis, keuangan korporat, dan kewirausahaan digital.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="w-10 h-10 rounded-lg bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">gavel</span>
+</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-3 py-1 rounded-full">Terakreditasi Unggul</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Ilmu Hukum</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">Fakultas Hukum • S1</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Kajian hukum tata negara, hukum bisnis internasional, dan praktik peradilan semu yang komprehensif.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="w-10 h-10 rounded-lg bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">architecture</span>
+</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-3 py-1 rounded-full">Terakreditasi Unggul</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Arsitektur</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">Fakultas Teknik • S1</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Perancangan ruang berkelanjutan, arsitektur tropis modern, dan perencanaan kota cerdas.</p>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-6 hover:border-secondary transition-colors">
+<div class="flex items-center justify-between gap-2 mb-4">
+<span class="w-10 h-10 rounded-lg bg-primary-fixed text-primary flex items-center justify-center">
+<span class="material-symbols-outlined">campaign</span>
+</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-3 py-1 rounded-full">Terakreditasi Unggul</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-1">Ilmu Komunikasi</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mb-3">Fakultas Ilmu Sosial &amp; Politik • S1</p>
+<p class="font-body-md text-body-md text-on-surface-variant">Strategi komunikasi publik, jurnalisme data, dan manajemen media digital di era informasi.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- 6. Seksi Dua Kolom Berita Terbaru & Pengumuman Resmi -->
+<section class="bg-surface py-16 lg:py-20 border-t border-outline-variant" id="berita">
+<div class="max-w-7xl mx-auto px-6">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-10">
+<!-- Kolom Kiri: Berita Terbaru -->
+<div class="lg:col-span-7">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-headline-sm text-headline-sm text-primary">Berita Terbaru</h2>
+<a class="font-label-lg text-label-lg text-secondary hover:underline" href="#berita">Semua Berita</a>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden group">
+<div class="aspect-video overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A modern university research laboratory at Universitas Negeri Nusantara where Indonesian researchers and students in white lab coats collaborate around advanced analytical equipment. Bright, clean institutional lighting, crisp white and deep navy accents, modern corporate academic photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAa_vt2P0FiJSBQzS1X3cG3oai1BT22Uk5lSu-LaF81FOSrlIv3MMljhMFIB0jTMzVC2N3yRq5QX9OzI4dwmPMxbjFiKy7TJkr_rZQ7L3FaXXA_jthvMTB7OtBWrRcyPewAEJPlNszmHLCbI8E32c24F4ZNIy9ZhDzjh_iE9v2pk6u-Z364bX-QNzM0Qusk7GMVtWIVnbS2imuUhXxopEjxjf__nsLJT8HQS6aqOB7EzJiGEX7jT2S2tUyITA_ma2w"/>
+</div>
+<div class="p-5">
+<div class="font-label-md text-label-md text-on-tertiary-container mb-2">12 Mei 2026</div>
+<h3 class="font-title-md text-title-md text-primary mb-2 group-hover:text-secondary transition-colors">
+                    Tim Riset UNN Raih Hibah Inovasi Energi Terbarukan Tingkat Asia Tenggara
+                  </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Kolaborasi lintas fakultas berhasil mengembangkan prototipe panel surya berdaya serap tinggi.</p>
+</div>
+</article>
+<article class="bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden group">
+<div class="aspect-video overflow-hidden bg-surface-container-low">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="An international academic conference inside a sleek, modern university auditorium with deep navy seating and bright stage lighting. A keynote speaker presents data on a large screen to an attentive audience of students and faculty. Clean, authoritative institutional style." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCtSlT2Ah7UDWgjGnDBeMSeQIh8kTlT7jpeGHDHsVzoFQBFZwyG1awiGShvVcc7MqWpoOdOP7GaomurPnKIbi1nWu13BM7JaKQMMPOUeaVdgV9ElcVaM-YtnrrPyzanWwv5AnX3kYVMxHrRhcSZrbI_RpTkcudYhZjzZpKzJ9otgB7b0LE7LTJEZ9RzsBIoZBNHUE3_JY7pvzIYbqA2Ud6i-l2aXl3G273LdYIuBv8vJiDw7xmgk-_qYux0M5z682I"/>
+</div>
+<div class="p-5">
+<div class="font-label-md text-label-md text-on-tertiary-container mb-2">8 Mei 2026</div>
+<h3 class="font-title-md text-title-md text-primary mb-2 group-hover:text-secondary transition-colors">
+                    UNN Gelar Konferensi Internasional Transformasi Digital Pendidikan Tinggi
+                  </h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Menghadirkan 25 pembicara dari universitas mitra di Asia, Eropa, dan Australia.</p>
+</div>
+</article>
+</div>
+</div>
+<!-- Kolom Kanan: Pengumuman Resmi -->
+<div class="lg:col-span-5" id="pengumuman">
+<div class="flex items-center justify-between mb-6">
+<h2 class="font-headline-sm text-headline-sm text-primary">Pengumuman Resmi</h2>
+<a class="font-label-lg text-label-lg text-secondary hover:underline" href="#pengumuman">Arsip</a>
+</div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl divide-y divide-outline-variant">
+<div class="p-5 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between gap-2 mb-1.5">
+<span class="font-label-md text-label-md text-on-tertiary-container">14 Mei 2026</span>
+<span class="bg-primary-fixed text-on-primary-fixed font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">Akademik</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Jadwal Registrasi Ulang Mahasiswa Baru Jalur SNBP 2026</h3>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:underline" href="#pengumuman">
+<span class="material-symbols-outlined text-[18px]">download</span>
+<span>Unduh Panduan (PDF)</span>
+</a>
+</div>
+<div class="p-5 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between gap-2 mb-1.5">
+<span class="font-label-md text-label-md text-on-tertiary-container">10 Mei 2026</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">Beasiswa</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Pembukaan Beasiswa Cendekia Nusantara Semester Ganjil 2026/2027</h3>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:underline" href="#pengumuman">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+<span>Baca Selengkapnya</span>
+</a>
+</div>
+<div class="p-5 hover:bg-surface-container-low transition-colors">
+<div class="flex items-center justify-between gap-2 mb-1.5">
+<span class="font-label-md text-label-md text-on-tertiary-container">4 Mei 2026</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed font-label-sm text-label-sm px-2.5 py-0.5 rounded-full">Wisuda</span>
+</div>
+<h3 class="font-title-md text-title-md text-primary mb-2">Verifikasi Data Ijazah &amp; Transkrip Calon Wisudawan Periode I</h3>
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:underline" href="#pengumuman">
+<span class="material-symbols-outlined text-[18px]">open_in_new</span>
+<span>Baca Selengkapnya</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- 7. Seksi Galeri Fasilitas Kampus -->
+<section class="bg-surface-container-lowest py-16 lg:py-20 border-t border-outline-variant" id="fasilitas">
+<div class="max-w-7xl mx-auto px-6">
+<div class="max-w-2xl mb-10">
+<h2 class="font-headline-md-mobile md:font-headline-md text-headline-md-mobile md:text-headline-md text-primary mb-2">
+            Fasilitas Kampus Modern
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Lingkungan belajar yang dirancang untuk mendukung kolaborasi akademik, riset unggulan, dan pengembangan minat bakat mahasiswa.
+          </p>
+</div>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+<div class="group rounded-xl overflow-hidden border border-outline-variant bg-surface-container-lowest">
+<div class="aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A bright, expansive modern university central library with floor-to-ceiling windows, sleek wooden study tables, and multi-level bookshelves. Soft natural daylight, clean minimalist academic architecture, subtle deep navy accents." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBPx2w6NInzY8pTE0kabpTFMzDR7YPb_HdejyLZO2Wxeb15KfZbDTbfKuMpRFB3Y3MnF3a7iqTAMTsUlyD4T6v5_h6J5sTIvtPQt-LKfoyepDq3mFRzBqXgsE3l5RJlosM2b1oPYPjaKaPNJdbdksCXabvsrdEzRh7LGydMDfYtz2qezHc8VLqggzaKkOSLEx1ieWJ94s4LnHIGnnZB_UYK1CfHW6CW9QRVDlNXMYz8h0TulHT_l9vNEPMVWj-K1xg"/>
+</div>
+<div class="p-4">
+<h3 class="font-title-md text-title-md text-primary">Perpustakaan Pusat</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Koleksi 250.000+ buku &amp; jurnal internasional.</p>
+</div>
+</div>
+<div class="group rounded-xl overflow-hidden border border-outline-variant bg-surface-container-lowest">
+<div class="aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="An integrated university science and engineering research laboratory featuring clean stainless steel workbenches, precision instruments, and bright LED lighting. High-tech institutional aesthetic in crisp white and cool blue tones." src="https://lh3.googleusercontent.com/aida-public/AB6AXuBDB3Kf6rA2CMk-TXCcDvwQpNBL7IvGuzCACSp10ffwWkkGPg_nwGpdiDOsARy20G-54BiB2x0bbBK4SjaR2djQibGvoS8c17K4bZi_Ctm81jQZNuja6YPNlATefKUjX4UnMD88C4sGbuOiU-wA_cvvOaqtVxynIgaEhOyKS4PbDxch8W1Npq0MJ1xX_y2aIdSGn79fdbmvgY5OSI-feYOf7zUVQZ8udZ7dXYk7EOQVcT2xWAjkchtjQEpW8J1NVn4"/>
+</div>
+<div class="p-4">
+<h3 class="font-title-md text-title-md text-primary">Laboratorium Riset Terpadu</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Pusat inovasi teknologi &amp; pengujian ilmiah.</p>
+</div>
+</div>
+<div class="group rounded-xl overflow-hidden border border-outline-variant bg-surface-container-lowest">
+<div class="aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A grand university auditorium interior with tiered deep navy velvet seating, acoustic wood paneling, and a wide modern stage. Warm architectural lighting, clean and authoritative institutional atmosphere." src="https://lh3.googleusercontent.com/aida-public/AB6AXuA7jLgn7y86zSvKbBI99ji-fTEeI7xTJ4VP56knsy4nKnmNW7zhCNnvsbuyIS_oHdvEOGAwL1R8dLCfrHa2EJJ65GfmWaQzyNPa7LbsYJXGNy-KCLYwtGrb0tqkY-nj91esP2COFPr2BBqkrzUUd7VGKOz0GZC-lYa52sS-UXyajFDwW7QdLKCoAAPT3b4MM96NQwvL6mT9tciAnSAa99L4QllULKRYYEKFSrVf1Xv_hlh-FeyKAY_iWbKrVNIjRjI"/>
+</div>
+<div class="p-4">
+<h3 class="font-title-md text-title-md text-primary">Auditorium Nusantara</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Kapasitas 2.500 kursi untuk acara nasional.</p>
+</div>
+</div>
+<div class="group rounded-xl overflow-hidden border border-outline-variant bg-surface-container-lowest">
+<div class="aspect-[4/3] overflow-hidden">
+<img class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" data-alt="A modern indoor university sport center featuring a polished hardwood basketball court, bright overhead stadium lighting, and clean architectural lines. Energetic yet organized academic campus facility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKAeLZbzijEsjTMV91gO5dwWJR-j9FS5a6RpkNAwRnDUTgAKNXpyQucxmKG0hFF-_Ap4Of-Ln5GKrgOEZMj5wkLR6KiYP-QgEYMQUtHulCkGRIy9V4Jg4V2P5b3bc1DpFnPJ_5Eh2B9NabPiOrgM1YXaYiciriL4TVULHztbhqvFpzWtBu_w1MmKOk4oJWHI0k41aRY0KuWJRlwKylOwVYojjh4SAv-8I-TZORbmkeSW19M8JkCXN-vMBZ63_FHjI"/>
+</div>
+<div class="p-4">
+<h3 class="font-title-md text-title-md text-primary">Sport Center</h3>
+<p class="font-body-sm text-body-sm text-on-surface-variant mt-1">Gelanggang olahraga berstandar nasional.</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer 4 Kolom -->
+<footer class="bg-primary dark:bg-inverse-surface text-on-primary dark:text-inverse-on-surface docked full-width bottom border-t border-outline-variant dark:border-outline">
+<div class="w-full max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Kolom 1: Profil Singkat UNN -->
+<div class="space-y-4">
+<div class="font-title-lg text-title-lg font-bold text-on-primary dark:text-inverse-on-surface">
+          Universitas Negeri Nusantara
+        </div>
+<p class="font-body-md text-body-md text-primary-fixed-dim">
+          Perguruan tinggi negeri berbadan hukum yang berkomitmen pada keunggulan akademik, riset inovatif, dan pengabdian kepada masyarakat.
+        </p>
+</div>
+<!-- Kolom 2: Tautan Cepat -->
+<div>
+<h3 class="font-title-md text-title-md text-on-primary mb-4">Tautan Cepat</h3>
+<ul class="space-y-2.5 font-body-md text-body-md">
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#profil">Profil Universitas</a></li>
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#program-studi">Program Studi</a></li>
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#kalender-akademik">Kalender Akademik</a></li>
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#fasilitas">Fasilitas Kampus</a></li>
+</ul>
+</div>
+<!-- Kolom 3: Sistem Informasi -->
+<div>
+<h3 class="font-title-md text-title-md text-on-primary mb-4">Sistem Informasi</h3>
+<ul class="space-y-2.5 font-body-md text-body-md">
+<li><a class="text-primary-fixed-dim dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#siakad">SIAKAD</a></li>
+<li><a class="text-primary-fixed-dim dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#e-learning">E-Learning</a></li>
+<li><a class="text-primary-fixed-dim dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#pmb">PMB</a></li>
+<li><a class="text-primary-fixed-dim dark:text-surface-variant hover:text-on-primary dark:hover:text-inverse-on-surface transition-colors duration-200" href="#repository">Repository</a></li>
+</ul>
+</div>
+<!-- Kolom 4: Kontak -->
+<div>
+<h3 class="font-title-md text-title-md text-on-primary mb-4">Kontak Resmi</h3>
+<ul class="space-y-2.5 font-body-md text-body-md text-primary-fixed-dim">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] mt-0.5">location_on</span>
+<span>Jl. Nusantara Raya No. 1, Depok, Jawa Barat 16424</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">call</span>
+<span>(021) 7890-1234</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px]">mail</span>
+<span>info@unn.ac.id</span>
+</li>
+</ul>
+</div>
+</div>
+<div class="border-t border-on-primary/15">
+<div class="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row justify-between items-center gap-2 font-body-sm text-body-sm text-primary-fixed-dim">
+<span>© 2025 Universitas Negeri Nusantara. Hak Cipta Dilindungi.</span>
+<span>Portal Resmi Akademik UNN</span>
+</div>
+</div>
+</footer>
+<script>
+    // Mobile Menu Toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Kalender Akademik Semester Filter
+    const tabs = document.querySelectorAll('.semester-tab');
+    const cards = document.querySelectorAll('.kalender-card');
+
+    tabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        const filter = tab.getAttribute('data-filter');
+
+        tabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary');
+          t.classList.add('bg-surface-container-lowest', 'text-on-surface-variant', 'border', 'border-outline-variant');
+        });
+
+        tab.classList.remove('bg-surface-container-lowest', 'text-on-surface-variant', 'border', 'border-outline-variant');
+        tab.classList.add('bg-primary-container', 'text-on-primary');
+
+        cards.forEach(card => {
+          if (filter === 'all' || card.getAttribute('data-semester') === filter) {
+            card.classList.remove('hidden');
+          } else {
+            card.classList.add('hidden');
+          }
+        });
+      });
+    });
+  </script>
+</body></html>

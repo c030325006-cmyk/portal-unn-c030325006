@@ -1,0 +1,715 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kelola Kalender Akademik - Portal Admin Universitas Negeri Nusantara</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "secondary-container": "#4069f2",
+            "on-secondary-container": "#fffbff",
+            "surface": "#f7f9fb",
+            "on-secondary-fixed-variant": "#0039b5",
+            "on-surface-variant": "#44474f",
+            "inverse-surface": "#2d3133",
+            "surface-variant": "#e0e3e5",
+            "on-tertiary-container": "#df7c0f",
+            "outline-variant": "#c4c6d0",
+            "on-tertiary-fixed": "#2f1500",
+            "error": "#ba1a1a",
+            "secondary-fixed": "#dce1ff",
+            "on-error": "#ffffff",
+            "on-primary-container": "#7b96cb",
+            "tertiary-fixed-dim": "#ffb77d",
+            "surface-container-highest": "#e0e3e5",
+            "tertiary": "#2b1300",
+            "on-tertiary-fixed-variant": "#6e3900",
+            "surface-container-low": "#f2f4f6",
+            "on-primary-fixed-variant": "#2a4676",
+            "primary": "#00183b",
+            "on-tertiary": "#ffffff",
+            "tertiary-container": "#4a2400",
+            "on-background": "#191c1e",
+            "surface-container": "#eceef0",
+            "on-primary": "#ffffff",
+            "on-secondary-fixed": "#001551",
+            "error-container": "#ffdad6",
+            "on-error-container": "#93000a",
+            "on-secondary": "#ffffff",
+            "primary-fixed-dim": "#acc7ff",
+            "on-primary-fixed": "#001b40",
+            "tertiary-fixed": "#ffdcc3",
+            "background": "#f7f9fb",
+            "secondary": "#1d4ed8",
+            "on-surface": "#191c1e",
+            "surface-container-high": "#e6e8ea",
+            "secondary-fixed-dim": "#b7c4ff",
+            "primary-fixed": "#d7e2ff",
+            "inverse-primary": "#acc7ff",
+            "surface-bright": "#f7f9fb",
+            "primary-container": "#0b2d5c",
+            "outline": "#747780",
+            "inverse-on-surface": "#eff1f3",
+            "surface-container-lowest": "#ffffff",
+            "surface-dim": "#d8dadc",
+            "surface-tint": "#435e90"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "margin": "1.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "gutter": "1.5rem",
+            "space-xl": "2.5rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "headline-md-mobile": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-md-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .academic-card-shadow {
+      box-shadow: 0 4px 12px -2px rgba(11, 45, 92, 0.06);
+    }
+    .modal-shadow {
+      box-shadow: 0 12px 24px -4px rgba(11, 45, 92, 0.12);
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased min-h-screen flex">
+<!-- Mobile Sidebar Backdrop -->
+<div class="fixed inset-0 bg-primary/50 z-40 hidden lg:hidden" id="sidebar-backdrop" onclick="toggleSidebar()"></div>
+<!-- Sidebar Kiri (Fixed Width, Deep Academic Navy #0B2D5C) -->
+<aside class="fixed inset-y-0 left-0 z-50 w-72 bg-primary-container text-on-primary flex flex-col justify-between transform -translate-x-full lg:translate-x-0 lg:static lg:inset-0 transition-transform duration-200 ease-in-out shrink-0" id="admin-sidebar">
+<div class="flex flex-col h-full">
+<!-- Bagian Atas: Logo UNN & Subjudul Portal Admin -->
+<div class="px-6 py-6 border-b border-on-primary-container/20 flex items-center justify-between">
+<div class="flex items-center gap-3">
+<div class="w-10 h-10 rounded-xl bg-on-primary flex items-center justify-center text-primary-container shrink-0">
+<span class="material-symbols-outlined text-[24px]" data-icon="school" data-weight="fill" style="font-variation-settings: 'FILL' 1;">school</span>
+</div>
+<div class="flex flex-col">
+<span class="font-title-md text-title-md font-bold tracking-tight text-on-primary leading-tight">UNN</span>
+<span class="font-label-sm text-label-sm text-primary-fixed-dim">Portal Admin</span>
+</div>
+</div>
+<button class="lg:hidden text-primary-fixed-dim hover:text-on-primary p-1 rounded-lg" onclick="toggleSidebar()">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<!-- Profil Pengguna -->
+<div class="px-6 py-5 border-b border-on-primary-container/20">
+<div class="flex items-center gap-3.5">
+<img class="w-11 h-11 rounded-full object-cover border-2 border-primary-fixed-dim/40 shrink-0" data-alt="A professional studio portrait of Dr. Ahmad Fauzi, an Indonesian male university administrator in his late forties wearing a crisp dark navy suit, white shirt, and subtle gold-trimmed glasses. Warm, authoritative, and approachable expression against a clean, soft neutral academic office background with balanced natural lighting and modern corporate minimalism." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAQ1FQ089mR-gmHrOlGzwcfajZRtnNGpdC9apvtCkl5OaWJNPU7G2NH-IS3j7BOiAlv9Typ7nBU8PWDSVJi5qT6mkEuOMD49P_UCHrO_7D2fziCqvRZv-3Iysh8goqWTa6Ln4Bu-pXhhc8VNhVJOA85aVtV6CoxR1pwwuMIEWvBRzcoLJKKaceOjlq2qyM_2zwz8tSESa19M_K0XyLPS0w_e-xpgx1Fi6MqTygVSBIsV2wk1iH9ZfMXp5kRvBI80tc"/>
+<div class="flex flex-col min-w-0">
+<span class="font-label-lg text-label-lg text-on-primary truncate">Dr. Ahmad Fauzi</span>
+<span class="font-body-sm text-body-sm text-primary-fixed-dim truncate">Administrator</span>
+</div>
+</div>
+</div>
+<!-- Menu Navigasi Vertikal -->
+<nav aria-label="Navigasi Admin" class="flex-1 px-4 py-5 space-y-1.5 overflow-y-auto">
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="dashboard">dashboard</span>
+<span>Dashboard</span>
+</a>
+<!-- Active Item: Kalender Akademik -->
+<a class="relative flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg bg-secondary text-on-secondary shadow-sm transition-colors" href="#">
+<span class="absolute left-0 top-2 bottom-2 w-1 bg-on-tertiary-container rounded-r-full"></span>
+<span class="material-symbols-outlined text-[20px]" data-icon="calendar_month" data-weight="fill" style="font-variation-settings: 'FILL' 1;">calendar_month</span>
+<span>Kalender Akademik</span>
+</a>
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="campaign">campaign</span>
+<span>Berita &amp; Pengumuman</span>
+</a>
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="menu_book">menu_book</span>
+<span>Program Studi</span>
+</a>
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="apartment">apartment</span>
+<span>Fasilitas</span>
+</a>
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="home_work">home_work</span>
+<span>Profil &amp; Beranda</span>
+</a>
+<a class="flex items-center gap-3 px-3.5 py-2.5 rounded-xl font-label-lg text-label-lg text-primary-fixed-dim hover:bg-on-primary/10 hover:text-on-primary transition-colors" href="#">
+<span class="material-symbols-outlined text-[20px]" data-icon="manage_accounts">manage_accounts</span>
+<span>Manajemen Pengguna</span>
+</a>
+</nav>
+<!-- Bottom Sidebar Info -->
+<div class="px-6 py-4 border-t border-on-primary-container/20">
+<div class="flex items-center justify-between text-primary-fixed-dim">
+<span class="font-body-sm text-body-sm">Universitas Negeri Nusantara</span>
+<a class="p-1.5 rounded-lg hover:bg-on-primary/10 hover:text-on-primary transition-colors" href="#" title="Keluar">
+<span class="material-symbols-outlined text-[20px]" data-icon="logout">logout</span>
+</a>
+</div>
+</div>
+</div>
+</aside>
+<!-- Area Utama -->
+<div class="flex-1 flex flex-col min-w-0 bg-surface">
+<!-- Topbar / Header Halaman -->
+<header class="bg-surface-container-lowest border-b border-outline-variant px-6 py-4 sticky top-0 z-30">
+<div class="max-w-7xl mx-auto flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4">
+<div class="flex items-center gap-3">
+<button class="lg:hidden p-2 -ml-2 rounded-lg text-on-surface-variant hover:bg-surface-container-low" onclick="toggleSidebar()">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+<div>
+<h1 class="font-headline-sm text-headline-sm text-primary">Kelola Kalender Akademik</h1>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Tahun Akademik 2026/2027 • Universitas Negeri Nusantara</p>
+</div>
+</div>
+<div class="flex items-center gap-3">
+<div class="hidden md:flex items-center gap-2 px-3 py-1.5 rounded-lg bg-surface-container-low border border-outline-variant/60 text-on-surface-variant">
+<span class="material-symbols-outlined text-[18px] text-secondary" data-icon="event">event</span>
+<span class="font-label-md text-label-md">Senin, 10 Agustus 2026</span>
+</div>
+<span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">
+<span class="w-2 h-2 rounded-full bg-secondary"></span>
+            Semester Ganjil Aktif
+          </span>
+</div>
+</div>
+</header>
+<!-- Main Content Container -->
+<main class="flex-1 px-6 py-6 max-w-7xl w-full mx-auto space-y-6">
+<!-- 4 Kartu Statistik Ringkas -->
+<section aria-label="Ringkasan Statistik" class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-4 gap-6">
+<!-- Card 1 -->
+<div class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-5 academic-card-shadow flex items-start justify-between">
+<div class="space-y-1">
+<p class="font-label-md text-label-md text-on-surface-variant">Total Agenda Akademik</p>
+<p class="font-headline-md text-headline-md text-primary">24</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">TA 2026/2027</p>
+</div>
+<div class="w-11 h-11 rounded-xl bg-primary-fixed flex items-center justify-center text-primary-container">
+<span class="material-symbols-outlined text-[24px]" data-icon="calendar_today">calendar_today</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-5 academic-card-shadow flex items-start justify-between">
+<div class="space-y-1">
+<p class="font-label-md text-label-md text-on-surface-variant">Agenda Semester Ganjil</p>
+<p class="font-headline-md text-headline-md text-primary">12</p>
+<p class="font-body-sm text-body-sm text-secondary font-medium">Periode Ags - Jan</p>
+</div>
+<div class="w-11 h-11 rounded-xl bg-secondary-fixed flex items-center justify-center text-secondary">
+<span class="material-symbols-outlined text-[24px]" data-icon="event_note">event_note</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-5 academic-card-shadow flex items-start justify-between">
+<div class="space-y-1">
+<p class="font-label-md text-label-md text-on-surface-variant">Agenda Semester Genap</p>
+<p class="font-headline-md text-headline-md text-primary">10</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Periode Feb - Jul</p>
+</div>
+<div class="w-11 h-11 rounded-xl bg-tertiary-fixed flex items-center justify-center text-on-tertiary-fixed-variant">
+<span class="material-symbols-outlined text-[24px]" data-icon="date_range">date_range</span>
+</div>
+</div>
+<!-- Card 4 -->
+<div class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-5 academic-card-shadow flex items-start justify-between">
+<div class="space-y-1">
+<p class="font-label-md text-label-md text-on-surface-variant">Berita &amp; Pengumuman Terbit</p>
+<p class="font-headline-md text-headline-md text-primary">18</p>
+<p class="font-body-sm text-body-sm text-on-surface-variant">Publikasi Aktif</p>
+</div>
+<div class="w-11 h-11 rounded-xl bg-surface-container-high flex items-center justify-center text-primary">
+<span class="material-symbols-outlined text-[24px]" data-icon="newspaper">newspaper</span>
+</div>
+</div>
+</section>
+<!-- Bar Filter & Aksi -->
+<section class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl p-4 academic-card-shadow flex flex-col lg:flex-row lg:items-center lg:justify-between gap-4">
+<!-- Tab Filter Semester -->
+<div aria-label="Filter Semester" class="flex flex-wrap items-center gap-2" role="tablist">
+<button class="semester-tab px-4 py-2 rounded-lg font-label-lg text-label-lg bg-primary-container text-on-primary transition-colors" onclick="filterSemester('Semua', this)">
+            Semua
+          </button>
+<button class="semester-tab px-4 py-2 rounded-lg font-label-lg text-label-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="filterSemester('Ganjil', this)">
+            Ganjil
+          </button>
+<button class="semester-tab px-4 py-2 rounded-lg font-label-lg text-label-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="filterSemester('Genap', this)">
+            Genap
+          </button>
+<button class="semester-tab px-4 py-2 rounded-lg font-label-lg text-label-lg bg-surface-container-low text-on-surface-variant hover:bg-surface-container-high transition-colors" onclick="filterSemester('Antara', this)">
+            Antara
+          </button>
+</div>
+<!-- Pencarian & Tombol Utama -->
+<div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3">
+<div class="relative flex-1 sm:w-72">
+<span class="material-symbols-outlined text-[20px] text-outline absolute left-3 top-1/2 -translate-y-1/2 pointer-events-none" data-icon="search">search</span>
+<input class="w-full pl-10 pr-4 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary transition-shadow" id="search-input" oninput="applyFilters()" placeholder="Cari judul kegiatan atau kategori..." type="text"/>
+</div>
+<button class="inline-flex items-center justify-center gap-2 px-5 py-2.5 rounded-xl bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary transition-colors shrink-0" onclick="openModal()">
+<span class="material-symbols-outlined text-[20px]" data-icon="add">add</span>
+<span>+ Tambah Agenda Akademik</span>
+</button>
+</div>
+</section>
+<!-- Tabel Data CRUD (academic_events) -->
+<section class="bg-surface-container-lowest border border-outline-variant/70 rounded-xl academic-card-shadow overflow-hidden">
+<div class="overflow-x-auto">
+<table class="w-full text-left border-collapse">
+<thead>
+<tr class="bg-surface-container-low border-b border-outline-variant">
+<th class="px-6 py-3.5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Judul Kegiatan</th>
+<th class="px-6 py-3.5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Semester</th>
+<th class="px-6 py-3.5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Tahun Akademik</th>
+<th class="px-6 py-3.5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Rentang Tanggal</th>
+<th class="px-6 py-3.5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Kategori</th>
+<th class="px-6 py-3.5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider">Status Publikasi</th>
+<th class="px-6 py-3.5 font-label-md text-label-md text-on-surface-variant uppercase tracking-wider text-right">Aksi</th>
+</tr>
+</thead>
+<tbody class="divide-y divide-outline-variant/60" id="events-table-body">
+<!-- Row 1 -->
+<tr class="event-row hover:bg-surface-container-low/50 transition-colors" data-category="Registrasi" data-semester="Ganjil" data-title="Pengisian &amp; Persetujuan KRS Semester Ganjil">
+<td class="px-6 py-4">
+<div class="font-label-lg text-label-lg text-primary">Pengisian &amp; Persetujuan KRS Semester Ganjil</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">Ganjil</span>
+</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">2026/2027</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface">10 Ags 2026 - 21 Ags 2026</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">Registrasi</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Terbit
+                  </span>
+</td>
+<td class="px-6 py-4 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-outline-variant text-primary font-label-md text-label-md hover:bg-surface-container-low transition-colors" onclick="editRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Ubah</span>
+</button>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-error/30 text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors" onclick="deleteRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+<span>Hapus</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 2 -->
+<tr class="event-row hover:bg-surface-container-low/50 transition-colors" data-category="Perkuliahan" data-semester="Ganjil" data-title="Awal Kuliah Semester Ganjil">
+<td class="px-6 py-4">
+<div class="font-label-lg text-label-lg text-primary">Awal Kuliah Semester Ganjil</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">Ganjil</span>
+</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">2026/2027</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface">31 Ags 2026</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">Perkuliahan</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Terbit
+                  </span>
+</td>
+<td class="px-6 py-4 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-outline-variant text-primary font-label-md text-label-md hover:bg-surface-container-low transition-colors" onclick="editRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Ubah</span>
+</button>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-error/30 text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors" onclick="deleteRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+<span>Hapus</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 3 -->
+<tr class="event-row hover:bg-surface-container-low/50 transition-colors" data-category="Ujian" data-semester="Ganjil" data-title="Ujian Tengah Semester (UTS) Ganjil">
+<td class="px-6 py-4">
+<div class="font-label-lg text-label-lg text-primary">Ujian Tengah Semester (UTS) Ganjil</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">Ganjil</span>
+</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">2026/2027</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface">19 Okt 2026 - 30 Okt 2026</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">Ujian</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Terbit
+                  </span>
+</td>
+<td class="px-6 py-4 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-outline-variant text-primary font-label-md text-label-md hover:bg-surface-container-low transition-colors" onclick="editRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Ubah</span>
+</button>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-error/30 text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors" onclick="deleteRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+<span>Hapus</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 4 -->
+<tr class="event-row hover:bg-surface-container-low/50 transition-colors" data-category="Ujian" data-semester="Ganjil" data-title="Ujian Akhir Semester (UAS) Ganjil">
+<td class="px-6 py-4">
+<div class="font-label-lg text-label-lg text-primary">Ujian Akhir Semester (UAS) Ganjil</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">Ganjil</span>
+</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">2026/2027</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface">14 Des 2026 - 24 Des 2026</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">Ujian</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Terbit
+                  </span>
+</td>
+<td class="px-6 py-4 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-outline-variant text-primary font-label-md text-label-md hover:bg-surface-container-low transition-colors" onclick="editRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Ubah</span>
+</button>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-error/30 text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors" onclick="deleteRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+<span>Hapus</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 5 -->
+<tr class="event-row hover:bg-surface-container-low/50 transition-colors" data-category="Libur Akademik" data-semester="Ganjil" data-title="Libur Akhir Semester">
+<td class="px-6 py-4">
+<div class="font-label-lg text-label-lg text-primary">Libur Akhir Semester</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">Ganjil</span>
+</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">2026/2027</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface">04 Jan 2027 - 29 Jan 2027</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">Libur Akademik</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                    Draf
+                  </span>
+</td>
+<td class="px-6 py-4 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-outline-variant text-primary font-label-md text-label-md hover:bg-surface-container-low transition-colors" onclick="editRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Ubah</span>
+</button>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-error/30 text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors" onclick="deleteRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+<span>Hapus</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 6 -->
+<tr class="event-row hover:bg-surface-container-low/50 transition-colors" data-category="Perkuliahan" data-semester="Genap" data-title="Awal Kuliah Semester Genap">
+<td class="px-6 py-4">
+<div class="font-label-lg text-label-lg text-primary">Awal Kuliah Semester Genap</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md">Genap</span>
+</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">2026/2027</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface">15 Feb 2027</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">Perkuliahan</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-surface-container-high text-on-surface-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                    Draf
+                  </span>
+</td>
+<td class="px-6 py-4 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-outline-variant text-primary font-label-md text-label-md hover:bg-surface-container-low transition-colors" onclick="editRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Ubah</span>
+</button>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-error/30 text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors" onclick="deleteRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+<span>Hapus</span>
+</button>
+</div>
+</td>
+</tr>
+<!-- Row 7 -->
+<tr class="event-row hover:bg-surface-container-low/50 transition-colors" data-category="Seremonial" data-semester="Genap" data-title="Wisuda Periode II">
+<td class="px-6 py-4">
+<div class="font-label-lg text-label-lg text-primary">Wisuda Periode II</div>
+</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center px-2.5 py-0.5 rounded-lg bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md">Genap</span>
+</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">2026/2027</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface">22 Mei 2027</td>
+<td class="px-6 py-4 font-body-md text-body-md text-on-surface-variant">Seremonial</td>
+<td class="px-6 py-4">
+<span class="inline-flex items-center gap-1.5 px-2.5 py-1 rounded-full bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md">
+<span class="w-1.5 h-1.5 rounded-full bg-secondary"></span>
+                    Terbit
+                  </span>
+</td>
+<td class="px-6 py-4 text-right">
+<div class="inline-flex items-center gap-2">
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-outline-variant text-primary font-label-md text-label-md hover:bg-surface-container-low transition-colors" onclick="editRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="edit">edit</span>
+<span>Ubah</span>
+</button>
+<button class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg border border-error/30 text-error font-label-md text-label-md hover:bg-error-container/40 transition-colors" onclick="deleteRow(this)">
+<span class="material-symbols-outlined text-[16px]" data-icon="delete">delete</span>
+<span>Hapus</span>
+</button>
+</div>
+</td>
+</tr>
+</tbody>
+</table>
+</div>
+<!-- Empty State (Hidden by default) -->
+<div class="hidden px-6 py-12 text-center" id="empty-state">
+<span class="material-symbols-outlined text-[40px] text-outline mb-2" data-icon="event_busy">event_busy</span>
+<p class="font-title-md text-title-md text-primary">Tidak ada agenda ditemukan</p>
+<p class="font-body-md text-body-md text-on-surface-variant mt-1">Coba ubah kata kunci pencarian atau pilih filter semester lainnya.</p>
+</div>
+<!-- Paginasi di Bagian Bawah Tabel -->
+<div class="px-6 py-4 border-t border-outline-variant/60 bg-surface-container-lowest flex flex-col sm:flex-row items-center justify-between gap-4">
+<p class="font-body-md text-body-md text-on-surface-variant" id="pagination-info">
+            Menampilkan <span class="font-semibold text-on-surface">1-7</span> dari <span class="font-semibold text-on-surface">24</span> agenda
+          </p>
+<div class="flex items-center gap-1.5">
+<button class="px-3 py-1.5 rounded-lg border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-low disabled:opacity-50 transition-colors">
+              Sebelumnya
+            </button>
+<button class="w-8 h-8 rounded-lg bg-primary-container text-on-primary font-label-md text-label-md flex items-center justify-center">
+              1
+            </button>
+<button class="w-8 h-8 rounded-lg border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-low flex items-center justify-center transition-colors">
+              2
+            </button>
+<button class="w-8 h-8 rounded-lg border border-outline-variant text-on-surface-variant font-label-md text-label-md hover:bg-surface-container-low flex items-center justify-center transition-colors">
+              3
+            </button>
+<button class="px-3 py-1.5 rounded-lg border border-outline-variant text-primary font-label-md text-label-md hover:bg-surface-container-low transition-colors">
+              Berikutnya
+            </button>
+</div>
+</div>
+</section>
+</main>
+</div>
+<!-- Modal Tambah / Ubah Agenda Akademik -->
+<div class="fixed inset-0 z-50 hidden items-center justify-center bg-primary/40 p-4" id="event-modal">
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant w-full max-w-lg modal-shadow overflow-hidden">
+<div class="px-6 py-4 border-b border-outline-variant flex items-center justify-between">
+<h2 class="font-title-md text-title-md text-primary" id="modal-title">Tambah Agenda Akademik</h2>
+<button class="p-1 rounded-lg text-on-surface-variant hover:bg-surface-container-low" onclick="closeModal()">
+<span class="material-symbols-outlined" data-icon="close">close</span>
+</button>
+</div>
+<form class="p-6 space-y-4" id="event-form" onsubmit="handleFormSubmit(event)">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Judul Kegiatan</label>
+<input class="w-full px-3.5 py-2 rounded-lg border border-outline-variant font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Contoh: Pengisian KRS Semester Ganjil" required="" type="text"/>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Semester</label>
+<select class="w-full px-3.5 py-2 rounded-lg border border-outline-variant font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary">
+<option value="Ganjil">Ganjil</option>
+<option value="Genap">Genap</option>
+<option value="Antara">Antara</option>
+</select>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Tahun Akademik</label>
+<input class="w-full px-3.5 py-2 rounded-lg border border-outline-variant font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary" required="" type="text" value="2026/2027"/>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Rentang Tanggal</label>
+<input class="w-full px-3.5 py-2 rounded-lg border border-outline-variant font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="10 Ags 2026 - 21 Ags 2026" required="" type="text"/>
+</div>
+<div>
+<label class="block font-label-md text-label-md text-on-surface mb-1.5">Kategori</label>
+<input class="w-full px-3.5 py-2 rounded-lg border border-outline-variant font-body-md text-body-md focus:outline-none focus:ring-2 focus:ring-secondary" placeholder="Registrasi / Ujian" required="" type="text"/>
+</div>
+</div>
+<div class="pt-3 flex items-center justify-end gap-3 border-t border-outline-variant/60">
+<button class="px-4 py-2 rounded-lg border border-outline-variant font-label-lg text-label-lg text-on-surface-variant hover:bg-surface-container-low" onclick="closeModal()" type="button">
+            Batal
+          </button>
+<button class="px-5 py-2 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg hover:bg-primary" type="submit">
+            Simpan Agenda
+          </button>
+</div>
+</form>
+</div>
+</div>
+<!-- Toast Notification -->
+<div class="fixed bottom-5 right-5 z-50 hidden items-center gap-2.5 px-4 py-3 rounded-xl bg-primary-container text-on-primary modal-shadow" id="toast">
+<span class="material-symbols-outlined text-[20px] text-primary-fixed-dim" data-icon="check_circle">check_circle</span>
+<span class="font-label-lg text-label-lg" id="toast-message">Perubahan berhasil disimpan.</span>
+</div>
+<script>
+    let currentSemester = 'Semua';
+
+    function toggleSidebar() {
+      const sidebar = document.getElementById('admin-sidebar');
+      const backdrop = document.getElementById('sidebar-backdrop');
+      sidebar.classList.toggle('-translate-x-full');
+      backdrop.classList.toggle('hidden');
+    }
+
+    function filterSemester(semester, btnElement) {
+      currentSemester = semester;
+      document.querySelectorAll('.semester-tab').forEach(btn => {
+        btn.classList.remove('bg-primary-container', 'text-on-primary');
+        btn.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+      });
+      btnElement.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+      btnElement.classList.add('bg-primary-container', 'text-on-primary');
+      applyFilters();
+    }
+
+    function applyFilters() {
+      const query = document.getElementById('search-input').value.toLowerCase().trim();
+      const rows = document.querySelectorAll('.event-row');
+      let visibleCount = 0;
+
+      rows.forEach(row => {
+        const sem = row.getAttribute('data-semester');
+        const title = row.getAttribute('data-title').toLowerCase();
+        const category = row.getAttribute('data-category').toLowerCase();
+
+        const matchesSemester = (currentSemester === 'Semua' || sem === currentSemester);
+        const matchesQuery = (!query || title.includes(query) || category.includes(query));
+
+        if (matchesSemester && matchesQuery) {
+          row.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          row.classList.add('hidden');
+        }
+      });
+
+      const emptyState = document.getElementById('empty-state');
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+      }
+    }
+
+    function openModal(title = 'Tambah Agenda Akademik') {
+      document.getElementById('modal-title').textContent = title;
+      const modal = document.getElementById('event-modal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('event-modal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+    }
+
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      closeModal();
+      showToast('Agenda akademik berhasil disimpan.');
+    }
+
+    function editRow(btn) {
+      const row = btn.closest('tr');
+      const title = row.getAttribute('data-title');
+      openModal('Ubah: ' + title);
+    }
+
+    function deleteRow(btn) {
+      const row = btn.closest('tr');
+      const title = row.getAttribute('data-title');
+      row.remove();
+      showToast('Agenda "' + title + '" dihapus.');
+    }
+
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-message').textContent = msg;
+      toast.classList.remove('hidden');
+      toast.classList.add('flex');
+      setTimeout(() => {
+        toast.classList.add('hidden');
+        toast.classList.remove('flex');
+      }, 3000);
+    }
+  </script>
+</body></html>

@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+
+<html lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Masuk Portal Admin — Universitas Negeri Nusantara (UNN)</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "on-tertiary-fixed-variant": "#6e3900",
+            "tertiary-fixed": "#ffdcc3",
+            "on-primary-fixed": "#001b40",
+            "on-surface-variant": "#44474f",
+            "surface-container": "#eceef0",
+            "error": "#ba1a1a",
+            "outline": "#747780",
+            "surface": "#f7f9fb",
+            "on-tertiary": "#ffffff",
+            "surface-container-highest": "#e0e3e5",
+            "on-secondary": "#ffffff",
+            "on-secondary-fixed-variant": "#0039b5",
+            "error-container": "#ffdad6",
+            "on-surface": "#191c1e",
+            "on-primary-container": "#7b96cb",
+            "tertiary": "#2b1300",
+            "on-secondary-container": "#fffbff",
+            "surface-variant": "#e0e3e5",
+            "primary-container": "#0b2d5c",
+            "on-primary-fixed-variant": "#2a4676",
+            "surface-container-lowest": "#ffffff",
+            "primary-fixed-dim": "#acc7ff",
+            "surface-container-low": "#f2f4f6",
+            "inverse-primary": "#acc7ff",
+            "secondary-fixed-dim": "#b7c4ff",
+            "primary": "#00183b",
+            "tertiary-container": "#4a2400",
+            "background": "#f7f9fb",
+            "on-primary": "#ffffff",
+            "surface-dim": "#d8dadc",
+            "primary-fixed": "#d7e2ff",
+            "inverse-on-surface": "#eff1f3",
+            "on-error-container": "#93000a",
+            "outline-variant": "#c4c6d0",
+            "secondary-fixed": "#dce1ff",
+            "on-background": "#191c1e",
+            "on-tertiary-fixed": "#2f1500",
+            "surface-tint": "#435e90",
+            "secondary": "#1d4ed8",
+            "on-error": "#ffffff",
+            "surface-bright": "#f7f9fb",
+            "inverse-surface": "#2d3133",
+            "surface-container-high": "#e6e8ea",
+            "tertiary-fixed-dim": "#ffb77d",
+            "on-tertiary-container": "#df7c0f",
+            "on-secondary-fixed": "#001551",
+            "secondary-container": "#4069f2"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-xs": "0.25rem",
+            "space-md": "1rem",
+            "gutter": "1.5rem",
+            "margin": "1.5rem",
+            "space-sm": "0.5rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem"
+          },
+          "fontFamily": {
+            "body-sm": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-md": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "headline-md-mobile": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "headline-md-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .academic-grid-pattern {
+      background-image: radial-gradient(rgba(172, 199, 255, 0.14) 1px, transparent 1px);
+      background-size: 28px 28px;
+    }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased">
+<main class="min-h-screen lg:h-screen w-full grid grid-cols-1 lg:grid-cols-2 overflow-x-hidden">
+<!-- Sisi Kiri: Identitas & Informasi Hak Akses -->
+<section class="relative bg-primary-container text-on-primary flex flex-col justify-between p-space-lg sm:p-space-xl lg:p-12 overflow-hidden">
+<!-- Aksen Geometris & Akademik Halus -->
+<div class="absolute inset-0 academic-grid-pattern pointer-events-none"></div>
+<div class="absolute -top-24 -right-24 w-96 h-96 rounded-full border border-primary-fixed-dim/15 pointer-events-none"></div>
+<div class="absolute -top-12 -right-12 w-72 h-72 rounded-full border border-on-tertiary-container/20 pointer-events-none"></div>
+<div class="absolute -bottom-32 -left-20 w-80 h-80 rounded-full bg-primary/40 blur-3xl pointer-events-none"></div>
+<!-- Bagian Atas: Emblem Resmi UNN -->
+<div class="relative z-10 flex items-center gap-4">
+<div class="w-12 h-12 rounded-xl bg-on-primary/10 border border-on-primary/20 flex items-center justify-center shrink-0">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-2xl" style="font-variation-settings: 'FILL' 1;">account_balance</span>
+</div>
+<div>
+<p class="font-label-md text-label-md text-tertiary-fixed-dim uppercase tracking-wider">Portal Internal</p>
+<h2 class="font-title-lg text-title-lg text-on-primary font-bold tracking-tight">Universitas Negeri Nusantara</h2>
+</div>
+</div>
+<!-- Bagian Tengah: Judul Utama & Subjudul -->
+<div class="relative z-10 my-space-xl lg:my-0 max-w-xl">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-on-primary/10 border border-on-primary/15 mb-space-md">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+<span class="font-label-sm text-label-sm text-primary-fixed">Sistem Terpadu UNN</span>
+</div>
+<h1 class="font-headline-lg-mobile text-headline-lg-mobile lg:font-headline-lg lg:text-headline-lg text-on-primary mb-space-md">
+          Sistem Pengelolaan Portal &amp; Kalender Akademik
+        </h1>
+<p class="font-body-lg text-body-lg text-primary-fixed-dim">
+          Pusat kendali terotorisasi untuk mengelola publikasi informasi institusi, agenda akademik, dan konfigurasi layanan digital Universitas Negeri Nusantara.
+        </p>
+</div>
+<!-- Bagian Bawah: Dua Blok Hak Akses -->
+<div class="relative z-10 grid grid-cols-1 sm:grid-cols-2 gap-space-md">
+<!-- Kartu Administrator -->
+<div class="rounded-xl bg-primary/50 border border-on-primary/15 p-space-md backdrop-blur-sm">
+<div class="flex items-center gap-2.5 mb-space-sm">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-xl">admin_panel_settings</span>
+<h3 class="font-title-md text-title-md text-on-primary">Administrator</h3>
+</div>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim leading-relaxed">
+            Akses penuh pengelolaan sistem, manajemen pengguna, konfigurasi portal, dan publikasi kalender akademik.
+          </p>
+</div>
+<!-- Kartu Editor -->
+<div class="rounded-xl bg-primary/50 border border-on-primary/15 p-space-md backdrop-blur-sm">
+<div class="flex items-center gap-2.5 mb-space-sm">
+<span class="material-symbols-outlined text-tertiary-fixed-dim text-xl">edit_document</span>
+<h3 class="font-title-md text-title-md text-on-primary">Editor</h3>
+</div>
+<p class="font-body-sm text-body-sm text-primary-fixed-dim leading-relaxed">
+            Akses pengelolaan konten berita, pengumuman resmi, serta pembaruan agenda akademik fakultas.
+          </p>
+</div>
+</div>
+</section>
+<!-- Sisi Kanan: Form Masuk Akun Internal -->
+<section class="bg-surface-container-lowest flex flex-col justify-center items-center p-space-lg sm:p-space-xl lg:p-12">
+<div class="w-full max-w-md">
+<!-- Header Form -->
+<div class="mb-space-xl">
+<h2 class="font-headline-md-mobile text-headline-md-mobile lg:font-headline-md lg:text-headline-md text-on-surface mb-space-sm">
+            Masuk Akun Internal
+          </h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+            Silakan masukkan kredensial institusi Anda untuk mengakses dasbor pengelolaan.
+          </p>
+</div>
+<!-- Form Login -->
+<form class="space-y-space-lg" id="adminLoginForm" onsubmit="handleLogin(event)">
+<!-- Input Email Institusi -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="email">
+              Email Institusi
+            </label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline text-xl">mail</span>
+</div>
+<input autocomplete="email" class="block w-full pl-11 pr-4 py-2.5 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary transition-colors" id="email" name="email" placeholder="nama@unn.ac.id" required="" type="email"/>
+</div>
+</div>
+<!-- Input Kata Sandi -->
+<div>
+<label class="block font-label-lg text-label-lg text-on-surface mb-space-xs" for="password">
+              Kata Sandi
+            </label>
+<div class="relative">
+<div class="absolute inset-y-0 left-0 pl-3.5 flex items-center pointer-events-none">
+<span class="material-symbols-outlined text-outline text-xl">lock</span>
+</div>
+<input autocomplete="current-password" class="block w-full pl-11 pr-11 py-2.5 bg-surface-container-lowest border border-outline-variant rounded-lg font-body-md text-body-md text-on-surface placeholder:text-outline focus:outline-none focus:ring-2 focus:ring-secondary focus:border-secondary transition-colors" id="password" name="password" placeholder="Masukkan kata sandi" required="" type="password"/>
+<button aria-label="Lihat atau sembunyikan kata sandi" class="absolute inset-y-0 right-0 pr-3.5 flex items-center text-outline hover:text-on-surface transition-colors focus:outline-none" id="togglePassword" type="button">
+<span class="material-symbols-outlined text-xl" id="toggleIcon">visibility</span>
+</button>
+</div>
+</div>
+<!-- Baris Opsi: Ingat Saya -->
+<div class="flex items-center justify-between">
+<label class="inline-flex items-center gap-2.5 cursor-pointer select-none">
+<input class="w-5 h-5 rounded border-outline text-secondary focus:ring-secondary" id="rememberMe" name="rememberMe" type="checkbox"/>
+<span class="font-body-md text-body-md text-on-surface-variant">Ingat Saya</span>
+</label>
+</div>
+<!-- Tombol Utama -->
+<button class="w-full py-3 px-space-lg bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg rounded-xl transition-colors duration-200 flex items-center justify-center gap-2 shadow-sm focus:outline-none focus:ring-2 focus:ring-secondary focus:ring-offset-2" type="submit">
+<span>Masuk ke Dashboard</span>
+</button>
+</form>
+<!-- Catatan Keamanan Akun Internal -->
+<div class="mt-space-lg p-space-md rounded-xl bg-surface border border-outline-variant/70 flex items-start gap-3">
+<span class="material-symbols-outlined text-on-tertiary-container text-xl shrink-0 mt-0.5">shield_lock</span>
+<p class="font-body-sm text-body-sm text-on-surface-variant leading-relaxed">
+            Akses portal ini terbatas hanya untuk staf dan pengelola terotorisasi Universitas Negeri Nusantara. Seluruh aktivitas masuk dan perubahan data dicatat secara otomatis untuk keamanan sistem.
+          </p>
+</div>
+<!-- Tautan Kembali ke Beranda Publik -->
+<div class="mt-space-xl pt-space-lg border-t border-outline-variant/60 text-center">
+<a class="inline-flex items-center gap-2 font-label-lg text-label-lg text-primary-container hover:text-secondary transition-colors" href="#">
+<span class="material-symbols-outlined text-lg">arrow_back</span>
+<span>Kembali ke Beranda Publik</span>
+</a>
+</div>
+</div>
+</section>
+</main>
+<script>
+    const togglePasswordBtn = document.getElementById('togglePassword');
+    const passwordInput = document.getElementById('password');
+    const toggleIcon = document.getElementById('toggleIcon');
+
+    togglePasswordBtn.addEventListener('click', function () {
+      const isPassword = passwordInput.getAttribute('type') === 'password';
+      passwordInput.setAttribute('type', isPassword ? 'text' : 'password');
+      toggleIcon.textContent = isPassword ? 'visibility_off' : 'visibility';
+    });
+
+    function handleLogin(event) {
+      event.preventDefault();
+      const btn = event.target.querySelector('button[type="submit"]');
+      const originalText = btn.innerHTML;
+      btn.disabled = true;
+      btn.innerHTML = '<span>Memverifikasi...</span>';
+      setTimeout(() => {
+        btn.disabled = false;
+        btn.innerHTML = originalText;
+      }, 1200);
+    }
+  </script>
+</body></html>

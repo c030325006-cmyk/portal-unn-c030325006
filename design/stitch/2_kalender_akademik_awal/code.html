@@ -1,0 +1,701 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Kalender Akademik Tahun Ajaran 2026/2027 - Universitas Negeri Nusantara</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          "colors": {
+            "surface-dim": "#d8dadc",
+            "tertiary-container": "#4a2400",
+            "error": "#ba1a1a",
+            "on-error-container": "#93000a",
+            "error-container": "#ffdad6",
+            "on-secondary-container": "#fffbff",
+            "surface-bright": "#f7f9fb",
+            "secondary-fixed": "#dce1ff",
+            "on-tertiary-fixed": "#2f1500",
+            "on-error": "#ffffff",
+            "tertiary-fixed": "#ffdcc3",
+            "on-tertiary-container": "#df7c0f",
+            "surface-container-high": "#e6e8ea",
+            "on-tertiary-fixed-variant": "#6e3900",
+            "on-primary-fixed": "#001b40",
+            "secondary-fixed-dim": "#b7c4ff",
+            "inverse-primary": "#acc7ff",
+            "primary-container": "#0b2d5c",
+            "surface-variant": "#e0e3e5",
+            "on-surface": "#191c1e",
+            "outline-variant": "#c4c6d0",
+            "on-primary-fixed-variant": "#2a4676",
+            "surface-container": "#eceef0",
+            "on-secondary-fixed": "#001551",
+            "outline": "#747780",
+            "primary": "#00183b",
+            "tertiary-fixed-dim": "#ffb77d",
+            "on-primary-container": "#7b96cb",
+            "surface-container-lowest": "#ffffff",
+            "surface-container-highest": "#e0e3e5",
+            "background": "#f7f9fb",
+            "tertiary": "#2b1300",
+            "inverse-surface": "#2d3133",
+            "on-secondary-fixed-variant": "#0039b5",
+            "primary-fixed": "#d7e2ff",
+            "inverse-on-surface": "#eff1f3",
+            "on-tertiary": "#ffffff",
+            "surface-container-low": "#f2f4f6",
+            "on-secondary": "#ffffff",
+            "surface": "#f7f9fb",
+            "surface-tint": "#435e90",
+            "secondary": "#1d4ed8",
+            "on-surface-variant": "#44474f",
+            "on-background": "#191c1e",
+            "on-primary": "#ffffff",
+            "secondary-container": "#4069f2",
+            "primary-fixed-dim": "#acc7ff"
+          },
+          "borderRadius": {
+            "DEFAULT": "0.125rem",
+            "lg": "0.25rem",
+            "xl": "0.5rem",
+            "full": "0.75rem"
+          },
+          "spacing": {
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-xs": "0.25rem",
+            "space-xl": "2.5rem",
+            "margin": "1.5rem",
+            "gutter": "1.5rem",
+            "space-lg": "1.5rem"
+          },
+          "fontFamily": {
+            "headline-md": ["Plus Jakarta Sans"],
+            "title-lg": ["Plus Jakarta Sans"],
+            "label-md": ["Plus Jakarta Sans"],
+            "body-sm": ["Plus Jakarta Sans"],
+            "headline-lg-mobile": ["Plus Jakarta Sans"],
+            "title-md": ["Plus Jakarta Sans"],
+            "body-md": ["Plus Jakarta Sans"],
+            "label-sm": ["Plus Jakarta Sans"],
+            "headline-sm": ["Plus Jakarta Sans"],
+            "headline-lg": ["Plus Jakarta Sans"],
+            "label-lg": ["Plus Jakarta Sans"],
+            "body-lg": ["Plus Jakarta Sans"],
+            "headline-md-mobile": ["Plus Jakarta Sans"]
+          },
+          "fontSize": {
+            "headline-md": ["32px", { "lineHeight": "40px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "title-lg": ["20px", { "lineHeight": "28px", "fontWeight": "600" }],
+            "label-md": ["12px", { "lineHeight": "16px", "letterSpacing": "0.02em", "fontWeight": "600" }],
+            "body-sm": ["12px", { "lineHeight": "18px", "fontWeight": "400" }],
+            "headline-lg-mobile": ["28px", { "lineHeight": "36px", "letterSpacing": "-0.015em", "fontWeight": "700" }],
+            "title-md": ["18px", { "lineHeight": "26px", "fontWeight": "600" }],
+            "body-md": ["14px", { "lineHeight": "22px", "fontWeight": "400" }],
+            "label-sm": ["11px", { "lineHeight": "14px", "letterSpacing": "0.03em", "fontWeight": "600" }],
+            "headline-sm": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "600" }],
+            "headline-lg": ["40px", { "lineHeight": "48px", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+            "label-lg": ["14px", { "lineHeight": "20px", "letterSpacing": "0.01em", "fontWeight": "600" }],
+            "body-lg": ["16px", { "lineHeight": "26px", "fontWeight": "400" }],
+            "headline-md-mobile": ["24px", { "lineHeight": "32px", "letterSpacing": "-0.01em", "fontWeight": "700" }]
+          }
+        }
+      }
+    }
+  </script>
+<style>
+    body {
+      font-family: 'Plus Jakarta Sans', sans-serif;
+    }
+    .material-symbols-outlined {
+      font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 20;
+      vertical-align: middle;
+    }
+    .academic-card-shadow {
+      box-shadow: 0 4px 12px -2px rgba(11, 45, 92, 0.06);
+    }
+    .academic-card-shadow:hover {
+      box-shadow: 0 12px 24px -4px rgba(11, 45, 92, 0.12);
+    }
+  </style>
+</head>
+<body class="bg-background text-on-background min-h-screen flex flex-col antialiased">
+<!-- Top Utility Bar -->
+<div class="bg-primary-container text-on-primary py-2 px-6 hidden md:block">
+<div class="max-w-7xl mx-auto flex justify-between items-center font-body-sm text-body-sm">
+<div class="flex items-center gap-6">
+<span class="flex items-center gap-1.5 text-primary-fixed">
+<span class="material-symbols-outlined text-[16px]">mail</span>
+          info@unn.ac.id
+        </span>
+<span class="flex items-center gap-1.5 text-primary-fixed">
+<span class="material-symbols-outlined text-[16px]">call</span>
+          (021) 7890-1234
+        </span>
+<span class="flex items-center gap-1.5 text-primary-fixed">
+<span class="material-symbols-outlined text-[16px]">location_on</span>
+          Jl. Nusantara Raya No. 1, Depok
+        </span>
+</div>
+<div class="flex items-center gap-2 bg-primary px-3 py-1 rounded-full">
+<span class="material-symbols-outlined text-[15px] text-on-tertiary-container" style="font-variation-settings: 'FILL' 1;">verified</span>
+<span class="font-label-sm text-label-sm text-on-primary">Terakreditasi Unggul BAN-PT</span>
+</div>
+</div>
+</div>
+<!-- Main TopNavBar -->
+<header class="bg-surface-container-lowest dark:bg-inverse-surface docked full-width top-0 sticky z-50 shadow-sm">
+<div class="flex justify-between items-center w-full max-w-7xl mx-auto px-6 py-4">
+<!-- Brand Logo -->
+<a class="flex items-center gap-3" href="#">
+<div class="w-10 h-10 rounded-xl bg-primary-container text-on-primary flex items-center justify-center font-title-lg text-title-lg font-bold shadow-sm">
+          UNN
+        </div>
+<span class="font-title-lg text-title-lg font-bold text-primary dark:text-inverse-primary tracking-tight">Universitas Negeri Nusantara</span>
+</a>
+<!-- Desktop Navigation Links -->
+<nav class="hidden lg:flex items-center gap-6 font-label-lg text-label-lg">
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Beranda</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Profil</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Program Studi</a>
+<a class="text-primary dark:text-inverse-primary font-bold border-b-2 border-primary dark:border-inverse-primary pb-1 transition-colors duration-200" href="#">Kalender Akademik</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Berita</a>
+<a class="text-on-surface-variant dark:text-surface-variant hover:text-primary dark:hover:text-inverse-primary transition-colors duration-200" href="#">Pengumuman</a>
+</nav>
+<!-- Trailing Primary Action & Mobile Menu Button -->
+<div class="flex items-center gap-3">
+<a class="hidden sm:inline-flex items-center gap-2 bg-primary-container hover:bg-primary text-on-primary font-label-lg text-label-lg px-space-lg py-space-sm rounded-xl transition-colors duration-200" href="#">
+          Portal Admin
+        </a>
+<button aria-label="Buka menu" class="lg:hidden p-2 rounded-lg text-on-surface hover:bg-surface-container transition-colors" id="mobile-menu-btn" type="button">
+<span class="material-symbols-outlined">menu</span>
+</button>
+</div>
+</div>
+<!-- Mobile Navigation Drawer -->
+<div class="hidden lg:hidden bg-surface-container-lowest px-6 pb-4 space-y-2 border-t border-outline-variant" id="mobile-menu">
+<a class="block py-2 font-label-lg text-label-lg text-on-surface-variant" href="#">Beranda</a>
+<a class="block py-2 font-label-lg text-label-lg text-on-surface-variant" href="#">Profil</a>
+<a class="block py-2 font-label-lg text-label-lg text-on-surface-variant" href="#">Program Studi</a>
+<a class="block py-2 font-label-lg text-label-lg text-primary font-bold" href="#">Kalender Akademik</a>
+<a class="block py-2 font-label-lg text-label-lg text-on-surface-variant" href="#">Berita</a>
+<a class="block py-2 font-label-lg text-label-lg text-on-surface-variant" href="#">Pengumuman</a>
+<a class="block mt-2 text-center bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2.5 rounded-xl" href="#">Portal Admin</a>
+</div>
+</header>
+<!-- Main Content -->
+<main class="flex-grow w-full max-w-7xl mx-auto px-6 py-8">
+<!-- Breadcrumb -->
+<nav aria-label="Breadcrumb" class="mb-6">
+<ol class="flex items-center gap-2 font-body-sm text-body-sm text-on-surface-variant">
+<li><a class="hover:text-primary transition-colors" href="#">Beranda</a></li>
+<li class="text-outline">/</li>
+<li aria-current="page" class="text-primary font-semibold">Kalender Akademik</li>
+</ol>
+</nav>
+<!-- Page Header -->
+<section class="mb-8 flex flex-col lg:flex-row lg:items-end justify-between gap-6">
+<div class="max-w-3xl">
+<div class="inline-flex items-center gap-2 bg-tertiary-fixed text-on-tertiary-fixed-variant px-3 py-1 rounded-full mb-3">
+<span class="w-2 h-2 rounded-full bg-on-tertiary-container"></span>
+<span class="font-label-md text-label-md">Agenda Resmi Akademik</span>
+</div>
+<h1 class="font-headline-lg-mobile md:font-headline-lg text-headline-lg-mobile md:text-headline-lg text-primary mb-3">
+          Kalender Akademik Tahun Ajaran 2026/2027
+        </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+          Jadwal resmi seluruh kegiatan akademik Universitas Negeri Nusantara meliputi masa registrasi, perkuliahan, ujian tengah dan akhir semester, yudisium, wisuda, serta hari libur akademik untuk seluruh fakultas dan program studi.
+        </p>
+</div>
+<div class="shrink-0">
+<button class="inline-flex items-center gap-2 bg-surface-container-lowest hover:bg-surface-container-low text-primary border border-outline-variant font-label-lg text-label-lg px-5 py-3 rounded-xl academic-card-shadow transition-all duration-200" type="button">
+<span class="material-symbols-outlined text-[20px] text-on-tertiary-container">download</span>
+          Unduh Kalender (PDF)
+        </button>
+</div>
+</section>
+<!-- Filter & Search Control Panel -->
+<section class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg academic-card-shadow mb-8">
+<!-- Semester Tabs -->
+<div aria-label="Filter Semester" class="flex flex-wrap items-center gap-2 pb-5 mb-5 border-b border-outline-variant" role="tablist">
+<button class="semester-tab bg-primary-container text-on-primary font-label-lg text-label-lg px-4 py-2 rounded-xl transition-colors duration-200" data-semester="all" type="button">
+          Semua Semester
+        </button>
+<button class="semester-tab bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-primary font-label-lg text-label-lg px-4 py-2 rounded-xl transition-colors duration-200" data-semester="Semester Ganjil" type="button">
+          Semester Ganjil
+        </button>
+<button class="semester-tab bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-primary font-label-lg text-label-lg px-4 py-2 rounded-xl transition-colors duration-200" data-semester="Semester Genap" type="button">
+          Semester Genap
+        </button>
+<button class="semester-tab bg-surface-container-low text-on-surface-variant hover:bg-surface-container hover:text-primary font-label-lg text-label-lg px-4 py-2 rounded-xl transition-colors duration-200" data-semester="Semester Antara" type="button">
+          Semester Antara
+        </button>
+</div>
+<!-- Controls Row -->
+<div class="grid grid-cols-1 md:grid-cols-12 gap-4">
+<!-- Academic Year Dropdown -->
+<div class="md:col-span-3">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="year-select">Tahun Akademik</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3 py-2.5 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-secondary focus:border-secondary" id="year-select">
+<option selected="" value="2026/2027">Tahun Akademik 2026/2027</option>
+<option value="2025/2026">Tahun Akademik 2025/2026</option>
+</select>
+</div>
+<!-- Category Dropdown -->
+<div class="md:col-span-4">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="category-select">Kategori Kegiatan</label>
+<select class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg px-3 py-2.5 font-body-md text-body-md text-on-surface focus:ring-2 focus:ring-secondary focus:border-secondary" id="category-select">
+<option selected="" value="all">Semua Kategori</option>
+<option value="Registrasi &amp; KRS">Registrasi &amp; KRS</option>
+<option value="Perkuliahan">Perkuliahan</option>
+<option value="Ujian">Ujian</option>
+<option value="Wisuda &amp; Yudisium">Wisuda &amp; Yudisium</option>
+<option value="Libur Akademik">Libur Akademik</option>
+</select>
+</div>
+<!-- Search Input -->
+<div class="md:col-span-5">
+<label class="block font-label-md text-label-md text-on-surface-variant mb-1.5" for="search-input">Cari Agenda</label>
+<div class="relative">
+<span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-outline text-[20px]">search</span>
+<input class="w-full bg-surface-container-lowest border border-outline-variant rounded-lg pl-10 pr-4 py-2.5 font-body-md text-body-md text-on-surface placeholder:text-outline focus:ring-2 focus:ring-secondary focus:border-secondary" id="search-input" placeholder="Cari nama kegiatan atau agenda akademik..." type="text"/>
+</div>
+</div>
+</div>
+</section>
+<!-- Chronological Timeline List -->
+<section aria-label="Daftar Agenda Akademik" class="relative">
+<!-- Vertical Timeline Line (Desktop) -->
+<div class="hidden md:block absolute left-6 top-6 bottom-6 w-0.5 bg-outline-variant"></div>
+<div class="space-y-5" id="agenda-list">
+<!-- Card 1 -->
+<article class="agenda-card relative md:pl-16" data-category="Registrasi &amp; KRS" data-semester="Semester Ganjil">
+<div class="hidden md:flex absolute left-4 top-7 w-4 h-4 rounded-full bg-primary-container border-4 border-surface-container-lowest shadow-sm"></div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg academic-card-shadow transition-all duration-200 flex flex-col lg:flex-row lg:items-center gap-6">
+<!-- Date Block -->
+<div class="lg:w-48 shrink-0 bg-surface-container-low border-l-4 border-primary-container rounded-lg p-3.5">
+<div class="flex items-center gap-1.5 text-primary font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>Agustus 2026</span>
+</div>
+<div class="font-title-md text-title-md text-primary font-bold">10 – 21 Agu 2026</div>
+</div>
+<!-- Content -->
+<div class="flex-grow">
+<div class="flex flex-wrap items-center gap-2 mb-2">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Semester Ganjil</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Registrasi &amp; KRS</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm flex items-center gap-1 ml-auto lg:ml-2">
+<span class="material-symbols-outlined text-[15px]">location_on</span>
+                  Portal SIAKAD &amp; Dosen PA
+                </span>
+</div>
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5">Pengisian &amp; Persetujuan KRS Semester Ganjil</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Mahasiswa aktif wajib melakukan pengisian Kartu Rencana Studi (KRS) secara daring melalui Portal SIAKAD dan berkonsultasi dengan Dosen Pembimbing Akademik.
+              </p>
+</div>
+<!-- Action -->
+<div class="shrink-0 lg:text-right">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+                Detail Agenda
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 2 -->
+<article class="agenda-card relative md:pl-16" data-category="Perkuliahan" data-semester="Semester Ganjil">
+<div class="hidden md:flex absolute left-4 top-7 w-4 h-4 rounded-full bg-on-tertiary-container border-4 border-surface-container-lowest shadow-sm"></div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg academic-card-shadow transition-all duration-200 flex flex-col lg:flex-row lg:items-center gap-6">
+<div class="lg:w-48 shrink-0 bg-surface-container-low border-l-4 border-on-tertiary-container rounded-lg p-3.5">
+<div class="flex items-center gap-1.5 text-on-tertiary-fixed-variant font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>September 2026</span>
+</div>
+<div class="font-title-md text-title-md text-primary font-bold">1 Sep 2026</div>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap items-center gap-2 mb-2">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Semester Ganjil</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Perkuliahan</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm flex items-center gap-1 ml-auto lg:ml-2">
+<span class="material-symbols-outlined text-[15px]">location_on</span>
+                  Seluruh Fakultas UNN
+                </span>
+</div>
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5">Awal Kuliah Semester Ganjil 2026/2027</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Hari pertama pelaksanaan kegiatan belajar mengajar tatap muka dan bauran untuk seluruh program sarjana, magister, dan doktor di lingkungan UNN.
+              </p>
+</div>
+<div class="shrink-0 lg:text-right">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+                Detail Agenda
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 3 -->
+<article class="agenda-card relative md:pl-16" data-category="Ujian" data-semester="Semester Ganjil">
+<div class="hidden md:flex absolute left-4 top-7 w-4 h-4 rounded-full bg-primary-container border-4 border-surface-container-lowest shadow-sm"></div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg academic-card-shadow transition-all duration-200 flex flex-col lg:flex-row lg:items-center gap-6">
+<div class="lg:w-48 shrink-0 bg-surface-container-low border-l-4 border-primary-container rounded-lg p-3.5">
+<div class="flex items-center gap-1.5 text-primary font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>Oktober 2026</span>
+</div>
+<div class="font-title-md text-title-md text-primary font-bold">19 – 30 Okt 2026</div>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap items-center gap-2 mb-2">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Semester Ganjil</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Ujian</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm flex items-center gap-1 ml-auto lg:ml-2">
+<span class="material-symbols-outlined text-[15px]">location_on</span>
+                  Ruang Ujian Fakultas &amp; CBT
+                </span>
+</div>
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5">Ujian Tengah Semester (UTS) Ganjil</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Evaluasi tengah semester terstruktur bagi seluruh mata kuliah aktif. Kartu Ujian dapat diunduh melalui Portal SIAKAD minimal 3 hari sebelum pelaksanaan.
+              </p>
+</div>
+<div class="shrink-0 lg:text-right">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+                Detail Agenda
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 4 -->
+<article class="agenda-card relative md:pl-16" data-category="Ujian" data-semester="Semester Ganjil">
+<div class="hidden md:flex absolute left-4 top-7 w-4 h-4 rounded-full bg-primary-container border-4 border-surface-container-lowest shadow-sm"></div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg academic-card-shadow transition-all duration-200 flex flex-col lg:flex-row lg:items-center gap-6">
+<div class="lg:w-48 shrink-0 bg-surface-container-low border-l-4 border-primary-container rounded-lg p-3.5">
+<div class="flex items-center gap-1.5 text-primary font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>Desember 2026</span>
+</div>
+<div class="font-title-md text-title-md text-primary font-bold">7 – 18 Des 2026</div>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap items-center gap-2 mb-2">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Semester Ganjil</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Ujian</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm flex items-center gap-1 ml-auto lg:ml-2">
+<span class="material-symbols-outlined text-[15px]">location_on</span>
+                  Seluruh Fakultas UNN
+                </span>
+</div>
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5">Ujian Akhir Semester (UAS) Ganjil</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Pelaksanaan ujian akhir semester untuk penilaian capaian pembelajaran akhir. Mahasiswa wajib memenuhi syarat kehadiran minimal 75% perkuliahan.
+              </p>
+</div>
+<div class="shrink-0 lg:text-right">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+                Detail Agenda
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 5 -->
+<article class="agenda-card relative md:pl-16" data-category="Libur Akademik" data-semester="Semester Ganjil">
+<div class="hidden md:flex absolute left-4 top-7 w-4 h-4 rounded-full bg-on-tertiary-container border-4 border-surface-container-lowest shadow-sm"></div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg academic-card-shadow transition-all duration-200 flex flex-col lg:flex-row lg:items-center gap-6">
+<div class="lg:w-48 shrink-0 bg-surface-container-low border-l-4 border-on-tertiary-container rounded-lg p-3.5">
+<div class="flex items-center gap-1.5 text-on-tertiary-fixed-variant font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>Des 2026 – Jan 2027</span>
+</div>
+<div class="font-title-md text-title-md text-primary font-bold">24 Des – 3 Jan 2027</div>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap items-center gap-2 mb-2">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Semester Ganjil</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Libur Akademik</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm flex items-center gap-1 ml-auto lg:ml-2">
+<span class="material-symbols-outlined text-[15px]">location_on</span>
+                  Kampus Depok &amp; Jakarta
+                </span>
+</div>
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5">Libur Akhir Semester &amp; Natal/Tahun Baru</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Masa libur resmi pergantian tahun dan jeda antar semester. Layanan administrasi akademik tetap beroperasi terbatas secara daring.
+              </p>
+</div>
+<div class="shrink-0 lg:text-right">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+                Detail Agenda
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 6 -->
+<article class="agenda-card relative md:pl-16" data-category="Perkuliahan" data-semester="Semester Genap">
+<div class="hidden md:flex absolute left-4 top-7 w-4 h-4 rounded-full bg-primary-container border-4 border-surface-container-lowest shadow-sm"></div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg academic-card-shadow transition-all duration-200 flex flex-col lg:flex-row lg:items-center gap-6">
+<div class="lg:w-48 shrink-0 bg-surface-container-low border-l-4 border-primary-container rounded-lg p-3.5">
+<div class="flex items-center gap-1.5 text-primary font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>Februari 2027</span>
+</div>
+<div class="font-title-md text-title-md text-primary font-bold">8 – 19 Feb 2027</div>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap items-center gap-2 mb-2">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Semester Genap</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Perkuliahan</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm flex items-center gap-1 ml-auto lg:ml-2">
+<span class="material-symbols-outlined text-[15px]">location_on</span>
+                  Seluruh Fakultas UNN
+                </span>
+</div>
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5">Awal Kuliah Semester Genap 2026/2027</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Dimulainya perkuliahan efektif Semester Genap serta masa perubahan rencana studi (KPRS) bagi mahasiswa yang memerlukan penyesuaian jadwal.
+              </p>
+</div>
+<div class="shrink-0 lg:text-right">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+                Detail Agenda
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 7 -->
+<article class="agenda-card relative md:pl-16" data-category="Ujian" data-semester="Semester Genap">
+<div class="hidden md:flex absolute left-4 top-7 w-4 h-4 rounded-full bg-primary-container border-4 border-surface-container-lowest shadow-sm"></div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg academic-card-shadow transition-all duration-200 flex flex-col lg:flex-row lg:items-center gap-6">
+<div class="lg:w-48 shrink-0 bg-surface-container-low border-l-4 border-primary-container rounded-lg p-3.5">
+<div class="flex items-center gap-1.5 text-primary font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>Juni 2027</span>
+</div>
+<div class="font-title-md text-title-md text-primary font-bold">7 – 18 Jun 2027</div>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap items-center gap-2 mb-2">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Semester Genap</span>
+<span class="bg-secondary-fixed text-on-secondary-fixed-variant font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Ujian</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm flex items-center gap-1 ml-auto lg:ml-2">
+<span class="material-symbols-outlined text-[15px]">location_on</span>
+                  Seluruh Fakultas UNN
+                </span>
+</div>
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5">Ujian Akhir Semester (UAS) Genap</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Evaluasi akhir Semester Genap Tahun Ajaran 2026/2027 sebelum memasuki masa Yudisium dan persiapan Semester Antara.
+              </p>
+</div>
+<div class="shrink-0 lg:text-right">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+                Detail Agenda
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+<!-- Card 8 -->
+<article class="agenda-card relative md:pl-16" data-category="Wisuda &amp; Yudisium" data-semester="Semester Antara">
+<div class="hidden md:flex absolute left-4 top-7 w-4 h-4 rounded-full bg-on-tertiary-container border-4 border-surface-container-lowest shadow-sm"></div>
+<div class="bg-surface-container-lowest border border-outline-variant rounded-xl p-space-lg academic-card-shadow transition-all duration-200 flex flex-col lg:flex-row lg:items-center gap-6">
+<div class="lg:w-48 shrink-0 bg-surface-container-low border-l-4 border-on-tertiary-container rounded-lg p-3.5">
+<div class="flex items-center gap-1.5 text-on-tertiary-fixed-variant font-label-md text-label-md mb-1">
+<span class="material-symbols-outlined text-[16px]">calendar_month</span>
+<span>Juli 2027</span>
+</div>
+<div class="font-title-md text-title-md text-primary font-bold">24 Jul 2027</div>
+</div>
+<div class="flex-grow">
+<div class="flex flex-wrap items-center gap-2 mb-2">
+<span class="bg-primary-fixed text-on-primary-fixed font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Semester Antara</span>
+<span class="bg-tertiary-fixed text-on-tertiary-fixed-variant font-label-md text-label-md px-2.5 py-0.5 rounded-lg">Wisuda &amp; Yudisium</span>
+<span class="text-on-surface-variant font-body-sm text-body-sm flex items-center gap-1 ml-auto lg:ml-2">
+<span class="material-symbols-outlined text-[15px]">location_on</span>
+                  Auditorium Nusantara
+                </span>
+</div>
+<h2 class="font-title-lg text-title-lg text-primary mb-1.5">Wisuda Periode II Tahun 2027</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">
+                Sidang Terbuka Senat Akademik Universitas Negeri Nusantara dalam rangka pelantikan lulusan program Diploma, Sarjana, Magister, dan Doktor.
+              </p>
+</div>
+<div class="shrink-0 lg:text-right">
+<a class="inline-flex items-center gap-1.5 font-label-lg text-label-lg text-secondary hover:text-primary transition-colors" href="#">
+                Detail Agenda
+                <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+</a>
+</div>
+</div>
+</article>
+</div>
+<!-- Empty State (hidden by default) -->
+<div class="hidden bg-surface-container-lowest border border-outline-variant rounded-xl p-12 text-center" id="empty-state">
+<span class="material-symbols-outlined text-[48px] text-outline mb-3">event_busy</span>
+<h3 class="font-title-lg text-title-lg text-primary mb-1">Agenda Tidak Ditemukan</h3>
+<p class="font-body-md text-body-md text-on-surface-variant">Coba ubah kata kunci pencarian atau pilih filter semester dan kategori lainnya.</p>
+</div>
+</section>
+<!-- Pagination -->
+<section class="mt-8 flex flex-col sm:flex-row items-center justify-between gap-4 pt-6 border-t border-outline-variant">
+<p class="font-body-md text-body-md text-on-surface-variant">
+        Menampilkan <span class="font-semibold text-primary">1–8</span> dari <span class="font-semibold text-primary">24</span> agenda
+      </p>
+<nav aria-label="Paginasi" class="flex items-center gap-2">
+<button class="inline-flex items-center gap-1 px-3 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg transition-colors" type="button">
+<span class="material-symbols-outlined text-[18px]">chevron_left</span>
+          Sebelumnya
+        </button>
+<button aria-current="page" class="w-10 h-10 rounded-lg bg-primary-container text-on-primary font-label-lg text-label-lg" type="button">1</button>
+<button class="w-10 h-10 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg transition-colors" type="button">2</button>
+<button class="w-10 h-10 rounded-lg border border-outline-variant bg-surface-container-lowest text-on-surface-variant hover:bg-surface-container-low font-label-lg text-label-lg transition-colors" type="button">3</button>
+<button class="inline-flex items-center gap-1 px-3 py-2 rounded-lg border border-outline-variant bg-surface-container-lowest text-primary hover:bg-surface-container-low font-label-lg text-label-lg transition-colors" type="button">
+          Berikutnya
+          <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+</button>
+</nav>
+</section>
+</main>
+<!-- 4-Column Footer -->
+<footer class="bg-primary dark:bg-inverse-surface text-on-primary dark:text-inverse-on-surface docked full-width bottom border-t border-outline-variant dark:border-outline mt-12">
+<div class="w-full max-w-7xl mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+<!-- Column 1: Brand & Description -->
+<div>
+<div class="font-title-lg text-title-lg font-bold text-on-primary dark:text-inverse-on-surface mb-3">
+          Universitas Negeri Nusantara
+        </div>
+<p class="font-body-md text-body-md text-primary-fixed-dim">
+          Perguruan tinggi negeri unggulan yang berkomitmen mencetak cendekiawan berintegritas, inovatif, dan berdaya saing global.
+        </p>
+</div>
+<!-- Column 2: Tautan Cepat -->
+<div>
+<h3 class="font-title-md text-title-md text-on-primary mb-4">Tautan Cepat</h3>
+<ul class="space-y-2.5 font-body-md text-body-md">
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#">Profil Universitas</a></li>
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#">Program Studi</a></li>
+<li><a class="text-on-primary font-semibold transition-colors duration-200" href="#">Kalender Akademik</a></li>
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#">Fasilitas Kampus</a></li>
+</ul>
+</div>
+<!-- Column 3: Sistem Informasi -->
+<div>
+<h3 class="font-title-md text-title-md text-on-primary mb-4">Sistem Informasi</h3>
+<ul class="space-y-2.5 font-body-md text-body-md">
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#">SIAKAD</a></li>
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#">E-Learning</a></li>
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#">PMB</a></li>
+<li><a class="text-primary-fixed-dim hover:text-on-primary transition-colors duration-200" href="#">Repository</a></li>
+</ul>
+</div>
+<!-- Column 4: Kontak Resmi -->
+<div>
+<h3 class="font-title-md text-title-md text-on-primary mb-4">Kontak Resmi</h3>
+<ul class="space-y-2.5 font-body-md text-body-md text-primary-fixed-dim">
+<li class="flex items-start gap-2">
+<span class="material-symbols-outlined text-[18px] mt-0.5 text-on-tertiary-container">location_on</span>
+<span>Jl. Nusantara Raya No. 1, Depok, Jawa Barat 16424</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-on-tertiary-container">call</span>
+<span>(021) 7890-1234</span>
+</li>
+<li class="flex items-center gap-2">
+<span class="material-symbols-outlined text-[18px] text-on-tertiary-container">mail</span>
+<span>info@unn.ac.id</span>
+</li>
+</ul>
+</div>
+</div>
+<!-- Copyright Bar -->
+<div class="border-t border-on-primary-fixed-variant/40">
+<div class="max-w-7xl mx-auto px-6 py-5 flex flex-col sm:flex-row justify-between items-center gap-4 font-body-sm text-body-sm text-primary-fixed-dim">
+<p>© 2025 Universitas Negeri Nusantara. Hak Cipta Dilindungi.</p>
+<div class="flex items-center gap-4">
+<a class="hover:text-on-primary transition-colors" href="#">Kebijakan Privasi</a>
+<a class="hover:text-on-primary transition-colors" href="#">Syarat &amp; Ketentuan</a>
+</div>
+</div>
+</div>
+</footer>
+<script>
+    // Mobile menu toggle
+    const mobileMenuBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    mobileMenuBtn.addEventListener('click', () => {
+      mobileMenu.classList.toggle('hidden');
+    });
+
+    // Filter & Search functionality
+    const semesterTabs = document.querySelectorAll('.semester-tab');
+    const categorySelect = document.getElementById('category-select');
+    const searchInput = document.getElementById('search-input');
+    const agendaCards = document.querySelectorAll('.agenda-card');
+    const emptyState = document.getElementById('empty-state');
+
+    let activeSemester = 'all';
+
+    function filterAgendas() {
+      const selectedCategory = categorySelect.value;
+      const searchQuery = searchInput.value.toLowerCase().trim();
+      let visibleCount = 0;
+
+      agendaCards.forEach(card => {
+        const cardSemester = card.getAttribute('data-semester');
+        const cardCategory = card.getAttribute('data-category');
+        const cardText = card.textContent.toLowerCase();
+
+        const matchesSemester = activeSemester === 'all' || cardSemester === activeSemester;
+        const matchesCategory = selectedCategory === 'all' || cardCategory === selectedCategory;
+        const matchesSearch = searchQuery === '' || cardText.includes(searchQuery);
+
+        if (matchesSemester && matchesCategory && matchesSearch) {
+          card.classList.remove('hidden');
+          visibleCount++;
+        } else {
+          card.classList.add('hidden');
+        }
+      });
+
+      if (visibleCount === 0) {
+        emptyState.classList.remove('hidden');
+      } else {
+        emptyState.classList.add('hidden');
+      }
+    }
+
+    semesterTabs.forEach(tab => {
+      tab.addEventListener('click', () => {
+        semesterTabs.forEach(t => {
+          t.classList.remove('bg-primary-container', 'text-on-primary');
+          t.classList.add('bg-surface-container-low', 'text-on-surface-variant');
+        });
+        tab.classList.remove('bg-surface-container-low', 'text-on-surface-variant');
+        tab.classList.add('bg-primary-container', 'text-on-primary');
+
+        activeSemester = tab.getAttribute('data-semester');
+        filterAgendas();
+      });
+    });
+
+    categorySelect.addEventListener('change', filterAgendas);
+    searchInput.addEventListener('input', filterAgendas);
+  </script>
+</body></html>

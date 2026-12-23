@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" fill="none">
+  <rect width="800" height="480" fill="#0B2D5C"/>
+  <circle cx="660" cy="100" r="140" fill="#1D4ED8" fill-opacity="0.35"/>
+  <rect x="70" y="80" width="660" height="320" rx="20" fill="#123B75" stroke="#60A5FA" stroke-opacity="0.4"/>
+  <circle cx="230" cy="235" r="76" stroke="#F59E0B" stroke-width="8" fill="#0B2D5C"/>
+  <circle cx="230" cy="235" r="28" fill="#38BDF8"/>
+  <rect x="350" y="160" width="310" height="22" rx="8" fill="#F8FAFC"/>
+  <rect x="350" y="202" width="250" height="16" rx="6" fill="#93C5FD"/>
+  <rect x="350" y="234" width="280" height="16" rx="6" fill="#93C5FD"/>
+  <rect x="350" y="286" width="140" height="36" rx="10" fill="#D97706"/>
+  <text x="400" y="445" text-anchor="middle" fill="#DBEAFE" font-family="Segoe UI, sans-serif" font-size="18" font-weight="600">INOVASI &amp; RISET UNIVERSITAS NEGERI NUSANTARA</text>
+</svg>
