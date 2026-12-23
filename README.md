@@ -1,58 +1,72 @@
-<p align="center"><a href="https://laravel.com" target="_blank"><img src="https://raw.githubusercontent.com/laravel/art/master/logo-lockup/5%20SVG/2%20CMYK/1%20Full%20Color/laravel-logolockup-cmyk-red.svg" width="400" alt="Laravel Logo"></a></p>
+# Portal Resmi Universitas Negeri Nusantara (UNN)
+### Proyek Ujian Akhir Semester (UAS) Praktik Web — Project 1
 
-<p align="center">
-<a href="https://github.com/laravel/framework/actions"><img src="https://github.com/laravel/framework/workflows/tests/badge.svg" alt="Build Status"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/dt/laravel/framework" alt="Total Downloads"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/v/laravel/framework" alt="Latest Stable Version"></a>
-<a href="https://packagist.org/packages/laravel/framework"><img src="https://img.shields.io/packagist/l/laravel/framework" alt="License"></a>
-</p>
+| Identitas | Keterangan |
+|---|---|
+| **Nama Mahasiswa** | Ahmad Nabil |
+| **NIM** | `C030325006` |
+| **Nomor Urut Absen / Project** | `1` / **Project 1 — Universitas Negeri** |
+| **Modul Khusus (Pembeda)** | **Kalender Akademik dengan Filter Semester (`academic_events`)** |
+| **Dosen Pengampu** | Bapak Arifin Noor Asyikin |
+| **Tech Stack** | Laravel 13, PHP 8.4, Blade, Tailwind CSS 4, Alpine.js, MySQL (Lokal), PostgreSQL & Storage S3 di Supabase, FrankenPHP Container di Vercel |
 
-## About Laravel
+---
 
-Laravel is a web application framework with expressive, elegant syntax. We believe development must be an enjoyable and creative experience to be truly fulfilling. Laravel takes the pain out of development by easing common tasks used in many web projects, such as:
+## 1. Fitur Utama Aplikasi
 
-- [Simple, fast routing engine](https://laravel.com/docs/routing).
-- [Powerful dependency injection container](https://laravel.com/docs/container).
-- Multiple back-ends for [session](https://laravel.com/docs/session) and [cache](https://laravel.com/docs/cache) storage.
-- Expressive, intuitive [database ORM](https://laravel.com/docs/eloquent).
-- Database agnostic [schema migrations](https://laravel.com/docs/migrations).
-- [Robust background job processing](https://laravel.com/docs/queues).
-- [Real-time event broadcasting](https://laravel.com/docs/broadcasting).
+### A. Halaman Publik (Responsif `360 px` & `1366 px`)
+- **Beranda (`/`):** Topbar kontak, Sticky Navbar + menu mobile Alpine.js, Hero Slider, Sambutan Rektor, Highlight Kalender Akademik berfilter semester cepat, Visi-Misi, Program Studi Unggulan, Berita Terbaru, Pengumuman Resmi, Galeri Fasilitas, dan Footer 4 kolom (termasuk tautan Sistem Informasi).
+- **Modul Khusus — Kalender Akademik (`/kalender-akademik` & `/kalender-akademik/{slug}`):**
+  - Filter berdasarkan **Semester** (`Semua`, `Ganjil`, `Genap`, `Antara`), **Tahun Akademik**, **Kategori Kegiatan**, dan **Pencarian Kata Kunci** (`whereLike` portabel MySQL/PostgreSQL).
+  - Kartu statistik jumlah agenda tiap semester, penanda status waktu otomatis (*Sedang Berlangsung*, *Akan Datang*, *Selesai*), paginasi, serta halaman detail berbasis `slug` unik.
+- **Profil & Visi-Misi (`/profil`)**, **Program Studi (`/program-studi` & `/program-studi/{slug}`)**, **Berita (`/berita` & `/berita/{slug}`)**, **Pengumuman (`/pengumuman` & `/pengumuman/{slug}`)**, dan **Fasilitas (`/fasilitas` & `/fasilitas/{slug}`)**.
 
-Laravel is accessible, powerful, and provides tools required for large, robust applications.
+### B. Panel Internal & RBAC (`admin` vs `editor`)
+- **Autentikasi (`/login` & `/logout`):** Berbasis session tanpa registrasi publik, dilengkapi `throttle:5,1` dan validasi status akun aktif.
+- **Role `admin`:** Mengakses seluruh modul CRUD (`academic_events`, `posts`, `study_programs`, `facilities`, `campus_profiles`) + **Manajemen Pengguna (`/admin/users`)**.
+- **Role `editor`:** Hanya mengelola **Kalender Akademik (`/admin/academic-events`)** dan **Berita & Pengumuman (`/admin/posts`)**; akses ke `/admin/users` dan modul master lainnya otomatis ditolak dengan **HTTP `403 Forbidden`**.
 
-## Learning Laravel
+---
 
-Laravel has the most extensive and thorough [documentation](https://laravel.com/docs) and video tutorial library of all modern web application frameworks, making it a breeze to get started with the framework.
+## 2. Struktur Dokumentasi & Bukti Tugas (Bagian A: Tugas 1–12)
 
-In addition, [Laracasts](https://laracasts.com) contains thousands of video tutorials on a range of topics including Laravel, modern PHP, unit testing, and JavaScript. Boost your skills by digging into our comprehensive video library.
+- [`AGENTS.md`](AGENTS.md) — Aturan kerja agen AI (*guardrails*) pada repositori.
+- [`docs/PRD.md`](docs/PRD.md) — Product Requirements Document lengkap Portal UNN.
+- [`docs/prompt-desain.md`](docs/prompt-desain.md) — Prompt awal & daftar revisi desain Google Stitch.
+- [`docs/prompt-frontend.md`](docs/prompt-frontend.md) — Prompt pembangunan frontend publik dari PRD.
+- [`docs/prompt-backend.md`](docs/prompt-backend.md) — Prompt pembangunan backend, RBAC, CRUD, & pengujian.
+- [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) — Panduan migrasi PostgreSQL + Storage Supabase & deploy container Vercel.
+- [`docs/PANDUAN-DEMO-TANYA-JAWAB.md`](docs/PANDUAN-DEMO-TANYA-JAWAB.md) — Panduan skenario video YouTube & tanya jawab penguji.
+- `design/stitch/` — Hasil ekspor HTML, gambar layar, dan Design System dari MCP Google Stitch.
+- `supabase/rls_and_lockdown.sql` — Skrip SQL pengaktifan Row Level Security (RLS) seluruh tabel publik Supabase.
 
-You can also watch bite-sized lessons with real-world projects on [Laravel Learn](https://laravel.com/learn), where you will be guided through building a Laravel application from scratch while learning PHP fundamentals.
+---
 
-## Agentic Development
-
-Laravel's predictable structure and conventions make it ideal for AI coding agents like Claude Code, Cursor, and GitHub Copilot. Install [Laravel Boost](https://laravel.com/docs/ai) to supercharge your AI workflow:
+## 3. Cara Menjalankan Secara Lokal (MySQL)
 
 ```bash
-composer require laravel/boost --dev
+composer install
+cp .env.example .env
+php artisan key:generate
+php artisan storage:link
 
-php artisan boost:install
+# Pastikan database MySQL `unn_portal` sudah dibuat, lalu jalankan:
+php artisan migrate:fresh --seed
+
+# Kompilasi aset Tailwind CSS 4 + Alpine.js & jalankan server
+npm install
+npm run build
+php artisan serve
 ```
 
-Boost provides your agent 15+ tools and skills that help agents build Laravel applications while following best practices.
+> **Catatan Keamanan:** Kredensial akun uji lokal dikonfigurasi melalui variabel `ADMIN_EMAIL`, `ADMIN_PASSWORD`, `EDITOR_EMAIL`, dan `EDITOR_PASSWORD` di dalam berkas `.env` (tidak diunggah ke GitHub). Untuk pengujian penilaian online, kredensial akun admin uji dikirimkan secara terpisah sesuai ketentuan soal.
 
-## Contributing
+---
 
-Thank you for considering contributing to the Laravel framework! The contribution guide can be found in the [Laravel documentation](https://laravel.com/docs/contributions).
+## 4. Menjalankan Pengujian Otomatis (`php artisan test`)
 
-## Code of Conduct
+```bash
+php artisan test
+```
 
-In order to ensure that the Laravel community is welcoming to all, please review and abide by the [Code of Conduct](https://laravel.com/docs/contributions#code-of-conduct).
-
-## Security Vulnerabilities
-
-If you discover a security vulnerability within Laravel, please send an e-mail to Taylor Otwell via [taylor@laravel.com](mailto:taylor@laravel.com). All security vulnerabilities will be promptly addressed.
-
-## License
-
-The Laravel framework is open-sourced software licensed under the [MIT license](https://opensource.org/licenses/MIT).
+Seluruh **10 pengujian otomatis (98 assertions)** memeriksa halaman publik, filter semester Kalender Akademik, autentikasi, penolakan `403 Forbidden` pada role `editor` di Manajemen Pengguna, CRUD Admin & Editor, validasi server, generator `slug` unik, paginasi, dan unggah gambar Laravel Storage.
