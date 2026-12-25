@@ -8,7 +8,9 @@
 | **Nomor Urut Absen / Project** | `1` / **Project 1 — Universitas Negeri** |
 | **Modul Khusus (Pembeda)** | **Kalender Akademik dengan Filter Semester (`academic_events`)** |
 | **Dosen Pengampu** | Bapak Arifin Noor Asyikin |
-| **Tech Stack** | Laravel 13, PHP 8.4, Blade, Tailwind CSS 4, Alpine.js, MySQL (Lokal), PostgreSQL & Storage S3 di Supabase, FrankenPHP Container di Vercel |
+| **Tech Stack** | Laravel 13, PHP 8.4, Blade, Tailwind CSS 4, Alpine.js, MySQL (Lokal), PostgreSQL & Storage di Supabase, FrankenPHP Container di Vercel |
+| **URL Produksi Online (Vercel)** | [https://portal-unn-c030325006.vercel.app](https://portal-unn-c030325006.vercel.app) |
+| **Repositori GitHub** | [https://github.com/c030325006-cmyk/portal-unn-c030325006](https://github.com/c030325006-cmyk/portal-unn-c030325006) |
 
 ---
 
