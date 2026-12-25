@@ -1,0 +1,13 @@
+{
+  "$schema": "https://supabase.com/schemas/config/v1.json",
+  "project_id": "portal-unn-c030325006",
+  "api": {
+    "enabled": false
+  },
+  "storage": {
+    "enabled": true,
+    "s3_protocol": {
+      "enabled": true
+    }
+  }
+}

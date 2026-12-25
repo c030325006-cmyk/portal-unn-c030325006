@@ -14,30 +14,38 @@ class DatabaseSeeder extends Seeder
 {
     public function run(): void
     {
-        $adminEmail = env('ADMIN_EMAIL') ?: 'admin@unn.ac.id';
-        $adminPassword = env('ADMIN_PASSWORD') ?: 'AdminUNN#2026';
-        $editorEmail = env('EDITOR_EMAIL') ?: 'editor@unn.ac.id';
-        $editorPassword = env('EDITOR_PASSWORD') ?: 'EditorUNN#2026';
+        $admin = null;
+        $editor = null;
 
-        $admin = User::updateOrCreate(
-            ['email' => mb_strtolower($adminEmail)],
-            [
-                'name' => 'Ahmad Nabil (Administrator UNN)',
-                'password' => $adminPassword,
-                'role' => User::ROLE_ADMIN,
-                'is_active' => true,
-            ]
-        );
+        $adminEmail = config('unn.admin_email');
+        $adminPassword = config('unn.admin_password');
 
-        $editor = User::updateOrCreate(
-            ['email' => mb_strtolower($editorEmail)],
-            [
-                'name' => 'Tim Humas & Akademik (Editor UNN)',
-                'password' => $editorPassword,
-                'role' => User::ROLE_EDITOR,
-                'is_active' => true,
-            ]
-        );
+        if (filled($adminEmail) && filled($adminPassword)) {
+            $admin = User::updateOrCreate(
+                ['email' => mb_strtolower(trim((string) $adminEmail))],
+                [
+                    'name' => 'Ahmad Nabil (Administrator UNN)',
+                    'password' => (string) $adminPassword,
+                    'role' => User::ROLE_ADMIN,
+                    'is_active' => true,
+                ]
+            );
+        }
+
+        $editorEmail = config('unn.editor_email');
+        $editorPassword = config('unn.editor_password');
+
+        if (filled($editorEmail) && filled($editorPassword)) {
+            $editor = User::updateOrCreate(
+                ['email' => mb_strtolower(trim((string) $editorEmail))],
+                [
+                    'name' => 'Tim Humas & Akademik (Editor UNN)',
+                    'password' => (string) $editorPassword,
+                    'role' => User::ROLE_EDITOR,
+                    'is_active' => true,
+                ]
+            );
+        }
 
         $this->seedCampusProfiles();
         $this->seedStudyPrograms();
@@ -375,11 +383,11 @@ class DatabaseSeeder extends Seeder
         }
     }
 
-    private function seedPosts(User $admin, User $editor): void
+    private function seedPosts(?User $admin, ?User $editor): void
     {
         $posts = [
             [
-                'user_id' => $admin->id,
+                'user_id' => $admin?->id,
                 'type' => Post::TYPE_NEWS,
                 'title' => 'Tim Mahasiswa UNN Raih Medali Emas Inovasi Aplikasi Kota Cerdas Nasional 2026',
                 'slug' => 'tim-mahasiswa-unn-raih-medali-emas-inovasi-aplikasi-kota-cerdas-nasional-2026',
@@ -392,7 +400,7 @@ class DatabaseSeeder extends Seeder
                 'published_at' => now()->subDays(2),
             ],
             [
-                'user_id' => $editor->id,
+                'user_id' => $editor?->id,
                 'type' => Post::TYPE_NEWS,
                 'title' => 'UNN Resmikan Pusat Riset Transformasi Digital dan Keamanan Siber Nusantara',
                 'slug' => 'unn-resmikan-pusat-riset-transformasi-digital-dan-keamanan-siber-nusantara',
@@ -405,7 +413,7 @@ class DatabaseSeeder extends Seeder
                 'published_at' => now()->subDays(5),
             ],
             [
-                'user_id' => $admin->id,
+                'user_id' => $admin?->id,
                 'type' => Post::TYPE_NEWS,
                 'title' => 'Sidang Terbuka Senat UNN Kukuhkan 1.420 Wisudawan Periode Semester Ganjil',
                 'slug' => 'sidang-terbuka-senat-unn-kukuhkan-1420-wisudawan-periode-semester-ganjil',
@@ -418,7 +426,7 @@ class DatabaseSeeder extends Seeder
                 'published_at' => now()->subDays(9),
             ],
             [
-                'user_id' => $editor->id,
+                'user_id' => $editor?->id,
                 'type' => Post::TYPE_NEWS,
                 'title' => 'Kuliah Umum Internasional Bahas Etika Kecerdasan Buatan di Perguruan Tinggi',
                 'slug' => 'kuliah-umum-internasional-bahas-etika-kecerdasan-buatan-di-perguruan-tinggi',
@@ -431,7 +439,7 @@ class DatabaseSeeder extends Seeder
                 'published_at' => now()->subDays(14),
             ],
             [
-                'user_id' => $admin->id,
+                'user_id' => $admin?->id,
                 'type' => Post::TYPE_ANNOUNCEMENT,
                 'title' => 'Edaran Resmi Jadwal Ujian Akhir Semester (UAS) Ganjil TA 2026/2027',
                 'slug' => 'edaran-resmi-jadwal-ujian-akhir-semester-uas-ganjil-ta-2026-2027',
@@ -445,7 +453,7 @@ class DatabaseSeeder extends Seeder
                 'expires_at' => now()->addMonths(3)->toDateString(),
             ],
             [
-                'user_id' => $editor->id,
+                'user_id' => $editor?->id,
                 'type' => Post::TYPE_ANNOUNCEMENT,
                 'title' => 'Pembukaan Pendaftaran Beasiswa Unggulan Cendekia Nusantara Semester Genap',
                 'slug' => 'pembukaan-pendaftaran-beasiswa-unggulan-cendekia-nusantara-semester-genap',
@@ -459,7 +467,7 @@ class DatabaseSeeder extends Seeder
                 'expires_at' => now()->addMonths(4)->toDateString(),
             ],
             [
-                'user_id' => $admin->id,
+                'user_id' => $admin?->id,
                 'type' => Post::TYPE_ANNOUNCEMENT,
                 'title' => 'Jadwal Pembayaran UKT & Pengisian KRS Semester Genap TA 2026/2027',
                 'slug' => 'jadwal-pembayaran-ukt-dan-pengisian-krs-semester-genap-ta-2026-2027',
@@ -473,7 +481,7 @@ class DatabaseSeeder extends Seeder
                 'expires_at' => now()->addMonths(5)->toDateString(),
             ],
             [
-                'user_id' => $editor->id,
+                'user_id' => $editor?->id,
                 'type' => Post::TYPE_ANNOUNCEMENT,
                 'title' => 'Layanan Operasional Perpustakaan Pusat Selama Masa Libur Akhir Semester',
                 'slug' => 'layanan-operasional-perpustakaan-pusat-selama-masa-libur-akhir-semester',
@@ -493,12 +501,12 @@ class DatabaseSeeder extends Seeder
         }
     }
 
-    private function seedAcademicEvents(User $admin, User $editor): void
+    private function seedAcademicEvents(?User $admin, ?User $editor): void
     {
         $events = [
             // SEMESTER GANJIL 2026/2027
             [
-                'created_by' => $admin->id,
+                'created_by' => $admin?->id,
                 'title' => 'Pembayaran UKT & Pengisian KRS Semester Ganjil 2026/2027',
                 'slug' => 'pembayaran-ukt-dan-pengisian-krs-semester-ganjil-2026-2027',
                 'academic_year' => '2026/2027',
@@ -515,7 +523,7 @@ class DatabaseSeeder extends Seeder
                 'sort_order' => 1,
             ],
             [
-                'created_by' => $editor->id,
+                'created_by' => $editor?->id,
                 'title' => 'Pengenalan Kehidupan Kampus bagi Mahasiswa Baru (PKKMB) UNN 2026',
                 'slug' => 'pkkmb-mahasiswa-baru-unn-2026',
                 'academic_year' => '2026/2027',
@@ -532,7 +540,7 @@ class DatabaseSeeder extends Seeder
                 'sort_order' => 2,
             ],
             [
-                'created_by' => $admin->id,
+                'created_by' => $admin?->id,
                 'title' => 'Masa Perkuliahan Aktif Paruh Pertama Semester Ganjil',
                 'slug' => 'masa-perkuliahan-aktif-paruh-pertama-semester-ganjil-2026',
                 'academic_year' => '2026/2027',
@@ -549,7 +557,7 @@ class DatabaseSeeder extends Seeder
                 'sort_order' => 3,
             ],
             [
-                'created_by' => $admin->id,
+                'created_by' => $admin?->id,
                 'title' => 'Ujian Tengah Semester (UTS) Ganjil TA 2026/2027',
                 'slug' => 'ujian-tengah-semester-uts-ganjil-ta-2026-2027',
                 'academic_year' => '2026/2027',
@@ -566,7 +574,7 @@ class DatabaseSeeder extends Seeder
                 'sort_order' => 4,
             ],
             [
-                'created_by' => $admin->id,
+                'created_by' => $admin?->id,
                 'title' => 'Ujian Akhir Semester (UAS) & Proyek Akhir Mata Kuliah Semester Ganjil',
                 'slug' => 'ujian-akhir-semester-uas-semester-ganjil-2026-2027',
                 'academic_year' => '2026/2027',
@@ -583,7 +591,7 @@ class DatabaseSeeder extends Seeder
                 'sort_order' => 5,
             ],
             [
-                'created_by' => $editor->id,
+                'created_by' => $editor?->id,
                 'title' => 'Libur Akhir Semester Ganjil & Jeda Tahun Baru',
                 'slug' => 'libur-akhir-semester-ganjil-dan-jeda-tahun-baru-2027',
                 'academic_year' => '2026/2027',
@@ -602,7 +610,7 @@ class DatabaseSeeder extends Seeder
 
             // SEMESTER GENAP 2026/2027
             [
-                'created_by' => $admin->id,
+                'created_by' => $admin?->id,
                 'title' => 'Registrasi UKT & Pengisian KRS Semester Genap 2026/2027',
                 'slug' => 'registrasi-ukt-dan-pengisian-krs-semester-genap-2026-2027',
                 'academic_year' => '2026/2027',
@@ -619,7 +627,7 @@ class DatabaseSeeder extends Seeder
                 'sort_order' => 7,
             ],
             [
-                'created_by' => $admin->id,
+                'created_by' => $admin?->id,
                 'title' => 'Awal Perkuliahan Efektif Semester Genap TA 2026/2027',
                 'slug' => 'awal-perkuliahan-efektif-semester-genap-ta-2026-2027',
                 'academic_year' => '2026/2027',
@@ -636,7 +644,7 @@ class DatabaseSeeder extends Seeder
                 'sort_order' => 8,
             ],
             [
-                'created_by' => $editor->id,
+                'created_by' => $editor?->id,
                 'title' => 'Ujian Tengah Semester (UTS) Genap TA 2026/2027',
                 'slug' => 'ujian-tengah-semester-uts-genap-ta-2026-2027',
                 'academic_year' => '2026/2027',
@@ -653,7 +661,7 @@ class DatabaseSeeder extends Seeder
                 'sort_order' => 9,
             ],
             [
-                'created_by' => $admin->id,
+                'created_by' => $admin?->id,
                 'title' => 'Sidang Yudisium & Wisuda Periode Genap Universitas Negeri Nusantara',
                 'slug' => 'sidang-yudisium-dan-wisuda-periode-genap-unn-2027',
                 'academic_year' => '2026/2027',
@@ -670,7 +678,7 @@ class DatabaseSeeder extends Seeder
                 'sort_order' => 10,
             ],
             [
-                'created_by' => $admin->id,
+                'created_by' => $admin?->id,
                 'title' => 'Ujian Akhir Semester (UAS) Genap TA 2026/2027',
                 'slug' => 'ujian-akhir-semester-uas-genap-ta-2026-2027',
                 'academic_year' => '2026/2027',
@@ -689,7 +697,7 @@ class DatabaseSeeder extends Seeder
 
             // SEMESTER ANTARA 2026/2027
             [
-                'created_by' => $editor->id,
+                'created_by' => $editor?->id,
                 'title' => 'Pendaftaran & Pengisian KRS Semester Antara (Pendek) 2026/2027',
                 'slug' => 'pendaftaran-dan-krs-semester-antara-2026-2027',
                 'academic_year' => '2026/2027',
@@ -706,7 +714,7 @@ class DatabaseSeeder extends Seeder
                 'sort_order' => 12,
             ],
             [
-                'created_by' => $admin->id,
+                'created_by' => $admin?->id,
                 'title' => 'Perkuliahan Intensif & Evaluasi Akhir Semester Antara 2026/2027',
                 'slug' => 'perkuliahan-intensif-dan-evaluasi-akhir-semester-antara-2026-2027',
                 'academic_year' => '2026/2027',
