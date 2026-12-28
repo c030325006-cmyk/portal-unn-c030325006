@@ -38,7 +38,6 @@
 - [`docs/prompt-frontend.md`](docs/prompt-frontend.md) — Prompt pembangunan frontend publik dari PRD.
 - [`docs/prompt-backend.md`](docs/prompt-backend.md) — Prompt pembangunan backend, RBAC, CRUD, & pengujian.
 - [`docs/DEPLOYMENT.md`](docs/DEPLOYMENT.md) — Panduan migrasi PostgreSQL + Storage Supabase & deploy container Vercel.
-- [`docs/PANDUAN-DEMO-TANYA-JAWAB.md`](docs/PANDUAN-DEMO-TANYA-JAWAB.md) — Panduan skenario video YouTube & tanya jawab penguji.
 - `design/stitch/` — Hasil ekspor HTML, gambar layar, dan Design System dari MCP Google Stitch.
 - `supabase/rls_and_lockdown.sql` — Skrip SQL pengaktifan Row Level Security (RLS) seluruh tabel publik Supabase.
 
